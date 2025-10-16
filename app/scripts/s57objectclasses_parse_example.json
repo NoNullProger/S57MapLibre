@@ -1,0 +1,28 @@
+{
+  "object_classes": [
+    {
+      "code": 1,
+      "name": "Administration area (Named)",
+      "acronym": "ADMARE",
+      "attributes": ["JRSDTN", "NATION", "NOBJNM", "OBJNAM"],
+      "class": "G",
+      "primitives": ["Area"]
+    },
+    {
+      "code": 2,
+      "name": "Airport / airfield",
+      "acronym": "AIRARE",
+      "attributes": ["CATAIR", "CONDTN", "CONVIS", "NOBJNM", "OBJNAM", "STATUS"],
+      "class": "G",
+      "primitives": ["Point", "Area"]
+    },
+    {
+      "code": 3,
+      "name": "Anchor berth",
+      "acronym": "ACHBRT",
+      "attributes": ["CATACH", "DATEND", "DATSTA", "NOBJNM", "OBJNAM", "PEREND", "PERSTA", "RADIUS", "STATUS"],
+      "class": "G",
+      "primitives": ["Point", "Area"]
+    }
+  ]
+}

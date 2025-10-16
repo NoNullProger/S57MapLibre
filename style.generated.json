@@ -1,0 +1,42 @@
+{
+  "version": 8,
+  "name": "s57-s52-auto",
+  "sprite": "sprite_url",
+  "glyphs": "glyphs_url",
+  "sources": {
+    "mb": {
+      "type": "vector",
+      "tiles": [
+        "http://127.0.0.1:PORT/tiles/{z}/{x}/{y}.pbf"
+      ],
+      "minzoom": 6,
+      "maxzoom": 18
+    }
+  },
+  "layers": [
+    {
+      "id": "area-achare",
+      "type": "symbol",
+      "source": "mb",
+      "source-layer": "ACHARE",
+      "paint": {
+        "line-color": "#888888"
+      },
+      "layout": {
+        "icon-image": "ACHARE02"
+      }
+    },
+    {
+      "id": "area-lndare",
+      "type": "fill",
+      "source": "mb",
+      "source-layer": "LNDARE",
+      "paint": {
+        "fill-color": "#888888"
+      },
+      "layout": {
+        "text-field": "{OBJNAM}"
+      }
+    }
+  ]
+}

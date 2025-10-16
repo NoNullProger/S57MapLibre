@@ -1,0 +1,4623 @@
+{
+  "object_classes": [
+    {
+      "code": 1,
+      "name": "Administration area (Named)",
+      "acronym": "ADMARE",
+      "attributes": [
+        "JRSDTN",
+        "NATION",
+        "NOBJNM",
+        "OBJNAM"
+      ],
+      "class": "G",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 2,
+      "name": "Airport / airfield",
+      "acronym": "AIRARE",
+      "attributes": [
+        "CATAIR",
+        "CONDTN",
+        "CONVIS",
+        "NOBJNM",
+        "OBJNAM",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Area"
+      ]
+    },
+    {
+      "code": 3,
+      "name": "Anchor berth",
+      "acronym": "ACHBRT",
+      "attributes": [
+        "CATACH",
+        "DATEND",
+        "DATSTA",
+        "NOBJNM",
+        "OBJNAM",
+        "PEREND",
+        "PERSTA",
+        "RADIUS",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Area"
+      ]
+    },
+    {
+      "code": 1003,
+      "name": "Anchor",
+      "acronym": "ACHPNT",
+      "attributes": [],
+      "class": "",
+      "primitives": []
+    },
+    {
+      "code": 4,
+      "name": "Anchorage area",
+      "acronym": "ACHARE",
+      "attributes": [
+        "CATACH",
+        "DATEND",
+        "DATSTA",
+        "NOBJNM",
+        "OBJNAM",
+        "PEREND",
+        "PERSTA",
+        "RESTRN",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Area"
+      ]
+    },
+    {
+      "code": 5,
+      "name": "Beacon, cardinal",
+      "acronym": "BCNCAR",
+      "attributes": [
+        "BCNSHP",
+        "CATCAM",
+        "COLOUR",
+        "COLPAT",
+        "CONDTN",
+        "CONVIS",
+        "CONRAD",
+        "DATEND",
+        "DATSTA",
+        "ELEVAT",
+        "HEIGHT",
+        "MARSYS",
+        "NATCON",
+        "NOBJNM",
+        "OBJNAM",
+        "PEREND",
+        "PERSTA",
+        "STATUS",
+        "VERACC",
+        "VERDAT",
+        "VERLEN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point"
+      ]
+    },
+    {
+      "code": 6,
+      "name": "Beacon, isolated danger",
+      "acronym": "BCNISD",
+      "attributes": [
+        "BCNSHP",
+        "COLOUR",
+        "COLPAT",
+        "CONDTN",
+        "CONRAD",
+        "CONVIS",
+        "DATEND",
+        "DATSTA",
+        "ELEVAT",
+        "HEIGHT",
+        "MARSYS",
+        "NATCON",
+        "NOBJNM",
+        "OBJNAM",
+        "PEREND",
+        "PERSTA",
+        "STATUS",
+        "VERACC",
+        "VERDAT",
+        "VERLEN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point"
+      ]
+    },
+    {
+      "code": 7,
+      "name": "Beacon, lateral",
+      "acronym": "BCNLAT",
+      "attributes": [
+        "BCNSHP",
+        "CATLAM",
+        "COLOUR",
+        "COLPAT",
+        "CONDTN",
+        "CONRAD",
+        "CONVIS",
+        "DATEND",
+        "DATSTA",
+        "ELEVAT",
+        "HEIGHT",
+        "MARSYS",
+        "NATCON",
+        "NOBJNM",
+        "OBJNAM",
+        "PEREND",
+        "PERSTA",
+        "STATUS",
+        "VERACC",
+        "VERDAT",
+        "VERLEN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point"
+      ]
+    },
+    {
+      "code": 8,
+      "name": "Beacon, safe water",
+      "acronym": "BCNSAW",
+      "attributes": [
+        "BCNSHP",
+        "COLOUR",
+        "COLPAT",
+        "CONDTN",
+        "CONRAD",
+        "CONVIS",
+        "DATEND",
+        "DATSTA",
+        "ELEVAT",
+        "HEIGHT",
+        "MARSYS",
+        "NATCON",
+        "NOBJNM",
+        "OBJNAM",
+        "PEREND",
+        "PERSTA",
+        "STATUS",
+        "VERACC",
+        "VERDAT",
+        "VERLEN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point"
+      ]
+    },
+    {
+      "code": 9,
+      "name": "Beacon, special purpose/general",
+      "acronym": "BCNSPP",
+      "attributes": [
+        "BCNSHP",
+        "CATSPM",
+        "COLOUR",
+        "COLPAT",
+        "CONDTN",
+        "CONRAD",
+        "CONVIS",
+        "DATEND",
+        "DATSTA",
+        "ELEVAT",
+        "HEIGHT",
+        "MARSYS",
+        "NATCON",
+        "NOBJNM",
+        "OBJNAM",
+        "PEREND",
+        "PERSTA",
+        "STATUS",
+        "VERACC",
+        "VERDAT",
+        "VERLEN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point"
+      ]
+    },
+    {
+      "code": 10,
+      "name": "Berth",
+      "acronym": "BERTHS",
+      "attributes": [
+        "DATEND",
+        "DATSTA",
+        "DRVAL1",
+        "NOBJNM",
+        "OBJNAM",
+        "PEREND",
+        "PERSTA",
+        "QUASOU",
+        "SOUACC",
+        "STATUS",
+        "VERDAT"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Line",
+        "Area"
+      ]
+    },
+    {
+      "code": 11,
+      "name": "Bridge",
+      "acronym": "BRIDGE",
+      "attributes": [
+        "CATBRG",
+        "COLOUR",
+        "COLPAT",
+        "CONDTN",
+        "CONRAD",
+        "CONVIS",
+        "DATEND",
+        "DATSTA",
+        "HORACC",
+        "HORCLR",
+        "NATCON",
+        "NOBJNM",
+        "OBJNAM",
+        "VERACC",
+        "VERCCL",
+        "VERCLR",
+        "VERCOP",
+        "VERDAT"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Line",
+        "Area"
+      ]
+    },
+    {
+      "code": 12,
+      "name": "Building, single",
+      "acronym": "BUISGL",
+      "attributes": [
+        "BUISHP",
+        "COLOUR",
+        "COLPAT",
+        "CONDTN",
+        "CONRAD",
+        "CONVIS",
+        "ELEVAT",
+        "FUNCTN",
+        "HEIGHT",
+        "NATCON",
+        "NOBJNM",
+        "OBJNAM",
+        "STATUS",
+        "VERACC",
+        "VERDAT",
+        "VERLEN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Area"
+      ]
+    },
+    {
+      "code": 1012,
+      "name": "Building, religous",
+      "acronym": "BUIREL",
+      "attributes": [],
+      "class": "",
+      "primitives": []
+    },
+    {
+      "code": 13,
+      "name": "Built-up area",
+      "acronym": "BUAARE",
+      "attributes": [
+        "CATBUA",
+        "CONDTN",
+        "CONRAD",
+        "CONVIS",
+        "HEIGHT",
+        "NOBJNM",
+        "OBJNAM",
+        "VERACC",
+        "VERDAT"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Area"
+      ]
+    },
+    {
+      "code": 14,
+      "name": "Buoy, cardinal",
+      "acronym": "BOYCAR",
+      "attributes": [
+        "BOYSHP",
+        "CATCAM",
+        "COLOUR",
+        "COLPAT",
+        "CONRAD",
+        "DATEND",
+        "DATSTA",
+        "MARSYS",
+        "NATCON",
+        "NOBJNM",
+        "OBJNAM",
+        "PEREND",
+        "PERSTA",
+        "STATUS",
+        "VERACC",
+        "VERLEN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point"
+      ]
+    },
+    {
+      "code": 15,
+      "name": "Buoy, installation",
+      "acronym": "BOYINB",
+      "attributes": [
+        "BOYSHP",
+        "CATINB",
+        "COLOUR",
+        "COLPAT",
+        "CONRAD",
+        "DATEND",
+        "DATSTA",
+        "MARSYS",
+        "NATCON",
+        "NOBJNM",
+        "OBJNAM",
+        "PEREND",
+        "PERSTA",
+        "PRODCT",
+        "STATUS",
+        "VERACC",
+        "VERLEN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point"
+      ]
+    },
+    {
+      "code": 16,
+      "name": "Buoy, isolated danger",
+      "acronym": "BOYISD",
+      "attributes": [
+        "BOYSHP",
+        "COLOUR",
+        "COLPAT",
+        "CONRAD",
+        "DATEND",
+        "DATSTA",
+        "MARSYS",
+        "NATCON",
+        "NOBJNM",
+        "OBJNAM",
+        "PEREND",
+        "PERSTA",
+        "STATUS",
+        "VERACC",
+        "VERLEN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point"
+      ]
+    },
+    {
+      "code": 17,
+      "name": "Buoy, lateral",
+      "acronym": "BOYLAT",
+      "attributes": [
+        "BOYSHP",
+        "CATLAM",
+        "COLOUR",
+        "COLPAT",
+        "CONRAD",
+        "DATEND",
+        "DATSTA",
+        "MARSYS",
+        "NATCON",
+        "NOBJNM",
+        "OBJNAM",
+        "PEREND",
+        "PERSTA",
+        "STATUS",
+        "VERACC",
+        "VERLEN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point"
+      ]
+    },
+    {
+      "code": 18,
+      "name": "Buoy, safe water",
+      "acronym": "BOYSAW",
+      "attributes": [
+        "BOYSHP",
+        "COLOUR",
+        "COLPAT",
+        "CONRAD",
+        "DATEND",
+        "DATSTA",
+        "MARSYS",
+        "NATCON",
+        "NOBJNM",
+        "OBJNAM",
+        "PEREND",
+        "PERSTA",
+        "STATUS",
+        "VERACC",
+        "VERLEN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point"
+      ]
+    },
+    {
+      "code": 19,
+      "name": "Buoy, special purpose/general",
+      "acronym": "BOYSPP",
+      "attributes": [
+        "BOYSHP",
+        "CATSPM",
+        "COLOUR",
+        "COLPAT",
+        "CONRAD",
+        "DATEND",
+        "DATSTA",
+        "MARSYS",
+        "NATCON",
+        "NOBJNM",
+        "OBJNAM",
+        "PEREND",
+        "PERSTA",
+        "STATUS",
+        "VERACC",
+        "VERLEN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point"
+      ]
+    },
+    {
+      "code": 20,
+      "name": "Cable area",
+      "acronym": "CBLARE",
+      "attributes": [
+        "CATCBL",
+        "DATEND",
+        "DATSTA",
+        "NOBJNM",
+        "OBJNAM",
+        "RESTRN",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 21,
+      "name": "Cable, overhead",
+      "acronym": "CBLOHD",
+      "attributes": [
+        "CATCBL",
+        "CONDTN",
+        "CONRAD",
+        "CONVIS",
+        "DATEND",
+        "DATSTA",
+        "ICEFAC",
+        "NOBJNM",
+        "OBJNAM",
+        "STATUS",
+        "VERACC",
+        "VERCLR",
+        "VERCSA",
+        "VERDAT"
+      ],
+      "class": "G",
+      "primitives": [
+        "Line"
+      ]
+    },
+    {
+      "code": 22,
+      "name": "Cable, submarine",
+      "acronym": "CBLSUB",
+      "attributes": [
+        "BURDEP",
+        "CATCBL",
+        "CONDTN",
+        "DATEND",
+        "DATSTA",
+        "DRVAL1",
+        "DRVAL2",
+        "NOBJNM",
+        "OBJNAM",
+        "STATUS",
+        "VERDAT"
+      ],
+      "class": "G",
+      "primitives": [
+        "Line"
+      ]
+    },
+    {
+      "code": 23,
+      "name": "Canal",
+      "acronym": "CANALS",
+      "attributes": [
+        "CATCAN",
+        "CONDTN",
+        "DATEND",
+        "DATSTA",
+        "HORACC",
+        "HORCLR",
+        "HORWID",
+        "NOBJNM",
+        "OBJNAM",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Line",
+        "Area"
+      ]
+    },
+    {
+      "code": 24,
+      "name": "Canal bank",
+      "acronym": "CANBNK",
+      "attributes": [
+        "CONDTN",
+        "DATEND",
+        "DATSTA",
+        "NOBJNM",
+        "OBJNAM"
+      ],
+      "class": "G",
+      "primitives": [
+        "Line",
+        "Area"
+      ]
+    },
+    {
+      "code": 25,
+      "name": "Cargo transshipment area",
+      "acronym": "CTSARE",
+      "attributes": [
+        "DATEND",
+        "DATSTA",
+        "NOBJNM",
+        "OBJNAM",
+        "PEREND",
+        "PERSTA",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Area"
+      ]
+    },
+    {
+      "code": 26,
+      "name": "Causeway",
+      "acronym": "CAUSWY",
+      "attributes": [
+        "CONDTN",
+        "NATCON",
+        "NOBJNM",
+        "OBJNAM",
+        "STATUS",
+        "WATLEV"
+      ],
+      "class": "G",
+      "primitives": [
+        "Line",
+        "Area"
+      ]
+    },
+    {
+      "code": 27,
+      "name": "Caution area",
+      "acronym": "CTNARE",
+      "attributes": [
+        "DATEND",
+        "DATSTA",
+        "PEREND",
+        "PERSTA"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Area"
+      ]
+    },
+    {
+      "code": 1027,
+      "name": "Chain/Wire",
+      "acronym": "CHNWIR",
+      "attributes": [],
+      "class": "",
+      "primitives": []
+    },
+    {
+      "code": 28,
+      "name": "Checkpoint",
+      "acronym": "CHKPNT",
+      "attributes": [
+        "CATCHP",
+        "NOBJNM",
+        "OBJNAM",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Area"
+      ]
+    },
+    {
+      "code": 29,
+      "name": "Coastguard station",
+      "acronym": "CGUSTA",
+      "attributes": [
+        "DATEND",
+        "DATSTA",
+        "NOBJNM",
+        "OBJNAM",
+        "PEREND",
+        "PERSTA",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point"
+      ]
+    },
+    {
+      "code": 30,
+      "name": "Coastline",
+      "acronym": "COALNE",
+      "attributes": [
+        "CATCOA",
+        "COLOUR",
+        "CONRAD",
+        "CONVIS",
+        "ELEVAT",
+        "NOBJNM",
+        "OBJNAM",
+        "VERACC",
+        "VERDAT"
+      ],
+      "class": "G",
+      "primitives": [
+        "Line"
+      ]
+    },
+    {
+      "code": 31,
+      "name": "Contiguous zone",
+      "acronym": "CONZNE",
+      "attributes": [
+        "DATEND",
+        "DATSTA",
+        "NATION",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 32,
+      "name": "Continental shelf area",
+      "acronym": "COSARE",
+      "attributes": [
+        "NATION",
+        "NOBJNM",
+        "OBJNAM"
+      ],
+      "class": "G",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 33,
+      "name": "Control point",
+      "acronym": "CTRPNT",
+      "attributes": [
+        "CATCTR",
+        "DATEND",
+        "DATSTA",
+        "ELEVAT",
+        "NOBJNM",
+        "OBJNAM",
+        "VERACC",
+        "VERDAT"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point"
+      ]
+    },
+    {
+      "code": 34,
+      "name": "Conveyor",
+      "acronym": "CONVYR",
+      "attributes": [
+        "CATCON",
+        "COLOUR",
+        "COLPAT",
+        "CONDTN",
+        "CONRAD",
+        "CONVIS",
+        "DATEND",
+        "DATSTA",
+        "HEIGHT",
+        "LIFCAP",
+        "NOBJNM",
+        "OBJNAM",
+        "PRODCT",
+        "STATUS",
+        "VERACC",
+        "VERCLR",
+        "VERDAT",
+        "VERLEN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Line",
+        "Area"
+      ]
+    },
+    {
+      "code": 35,
+      "name": "Crane",
+      "acronym": "CRANES",
+      "attributes": [
+        "CATCRN",
+        "COLOUR",
+        "COLPAT",
+        "CONDTN",
+        "CONRAD",
+        "CONVIS",
+        "HEIGHT",
+        "LIFCAP",
+        "NOBJNM",
+        "OBJNAM",
+        "ORIENT",
+        "RADIUS",
+        "STATUS",
+        "VERACC",
+        "VERCLR",
+        "VERDAT",
+        "VERLEN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Area"
+      ]
+    },
+    {
+      "code": 36,
+      "name": "Current - non - gravitational",
+      "acronym": "CURENT",
+      "attributes": [
+        "CURVEL",
+        "DATEND",
+        "DATSTA",
+        "NOBJNM",
+        "OBJNAM",
+        "ORIENT",
+        "PEREND",
+        "PERSTA"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point"
+      ]
+    },
+    {
+      "code": 37,
+      "name": "Custom zone",
+      "acronym": "CUSZNE",
+      "attributes": [
+        "NATION"
+      ],
+      "class": "G",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 38,
+      "name": "Dam",
+      "acronym": "DAMCON",
+      "attributes": [
+        "CATDAM",
+        "COLOUR",
+        "COLPAT",
+        "CONDTN",
+        "CONRAD",
+        "CONVIS",
+        "DATEND",
+        "DATSTA",
+        "HEIGHT",
+        "NATCON",
+        "NOBJNM",
+        "OBJNAM",
+        "VERACC",
+        "VERDAT",
+        "VERLEN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Line",
+        "Area"
+      ]
+    },
+    {
+      "code": 39,
+      "name": "Daymark",
+      "acronym": "DAYMAR",
+      "attributes": [
+        "CATSPM",
+        "COLOUR",
+        "COLPAT",
+        "DATEND",
+        "DATSTA",
+        "ELEVAT",
+        "HEIGHT",
+        "NATCON",
+        "NOBJNM",
+        "OBJNAM",
+        "PEREND",
+        "PERSTA",
+        "STATUS",
+        "TOPSHP",
+        "VERACC",
+        "VERDAT",
+        "VERLEN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point"
+      ]
+    },
+    {
+      "code": 40,
+      "name": "Deep water route centerline",
+      "acronym": "DWRTCL",
+      "attributes": [
+        "CATTRK",
+        "DATEND",
+        "DATSTA",
+        "DRVAL1",
+        "DRVAL2",
+        "NOBJNM",
+        "OBJNAM",
+        "ORIENT",
+        "QUASOU",
+        "SOUACC",
+        "STATUS",
+        "TECSOU",
+        "TRAFIC",
+        "VERDAT"
+      ],
+      "class": "G",
+      "primitives": [
+        "Line"
+      ]
+    },
+    {
+      "code": 41,
+      "name": "Deep water route part",
+      "acronym": "DWRTPT",
+      "attributes": [
+        "DATEND",
+        "DATSTA",
+        "DRVAL1",
+        "DRVAL2",
+        "NOBJNM",
+        "OBJNAM",
+        "ORIENT",
+        "QUASOU",
+        "SOUACC",
+        "STATUS",
+        "TECSOU",
+        "TRAFIC",
+        "VERDAT",
+        "RESTRN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 42,
+      "name": "Depth area",
+      "acronym": "DEPARE",
+      "attributes": [
+        "DRVAL1",
+        "DRVAL2",
+        "QUASOU",
+        "SOUACC",
+        "VERDAT"
+      ],
+      "class": "G",
+      "primitives": [
+        "Line",
+        "Area"
+      ]
+    },
+    {
+      "code": 43,
+      "name": "Depth contour",
+      "acronym": "DEPCNT",
+      "attributes": [
+        "VALDCO",
+        "VERDAT"
+      ],
+      "class": "G",
+      "primitives": [
+        "Line"
+      ]
+    },
+    {
+      "code": 44,
+      "name": "Distance mark",
+      "acronym": "DISMAR",
+      "attributes": [
+        "CATDIS",
+        "DATEND",
+        "DATSTA",
+        "NOBJNM",
+        "OBJNAM"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point"
+      ]
+    },
+    {
+      "code": 45,
+      "name": "Dock area",
+      "acronym": "DOCARE",
+      "attributes": [
+        "CATDOC",
+        "CONDTN",
+        "DATEND",
+        "DATSTA",
+        "HORACC",
+        "HORCLR",
+        "NOBJNM",
+        "OBJNAM",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 46,
+      "name": "Dredged area",
+      "acronym": "DRGARE",
+      "attributes": [
+        "DRVAL1",
+        "DRVAL2",
+        "NOBJNM",
+        "OBJNAM",
+        "QUASOU",
+        "RESTRN",
+        "SOUACC",
+        "TECSOU",
+        "VERDAT"
+      ],
+      "class": "G",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 47,
+      "name": "Dry dock",
+      "acronym": "DRYDOC",
+      "attributes": [
+        "CONDTN",
+        "HORACC",
+        "HORCLR",
+        "HORLEN",
+        "HORWID",
+        "NOBJNM",
+        "OBJNAM",
+        "STATUS",
+        "DRVAL1",
+        "QUASOU",
+        "SOUACC",
+        "VERDAT"
+      ],
+      "class": "G",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 48,
+      "name": "Dumping ground",
+      "acronym": "DMPGRD",
+      "attributes": [
+        "CATDPG",
+        "NOBJNM",
+        "OBJNAM",
+        "RESTRN",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Area"
+      ]
+    },
+    {
+      "code": 49,
+      "name": "Dyke",
+      "acronym": "DYKCON",
+      "attributes": [
+        "CONDTN",
+        "CONRAD",
+        "DATEND",
+        "DATSTA",
+        "HEIGHT",
+        "NATCON",
+        "VERACC",
+        "VERDAT",
+        "VERLEN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Line",
+        "Area"
+      ]
+    },
+    {
+      "code": 50,
+      "name": "Exclusive Economic Zone",
+      "acronym": "EXEZNE",
+      "attributes": [
+        "NATION"
+      ],
+      "class": "G",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 51,
+      "name": "Fairway",
+      "acronym": "FAIRWY",
+      "attributes": [
+        "DATEND",
+        "DATSTA",
+        "DRVAL1",
+        "NOBJNM",
+        "OBJNAM",
+        "ORIENT",
+        "QUASOU",
+        "RESTRN",
+        "SOUACC",
+        "STATUS",
+        "TRAFIC",
+        "VERDAT"
+      ],
+      "class": "G",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 52,
+      "name": "Fence/wall",
+      "acronym": "FNCLNE",
+      "attributes": [
+        "CATFNC",
+        "COLOUR",
+        "COLPAT",
+        "CONDTN",
+        "CONRAD",
+        "CONVIS",
+        "ELEVAT",
+        "HEIGHT",
+        "NATCON",
+        "NOBJNM",
+        "OBJNAM",
+        "STATUS",
+        "VERACC",
+        "VERDAT",
+        "VERLEN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Line"
+      ]
+    },
+    {
+      "code": 53,
+      "name": "Ferry route",
+      "acronym": "FERYRT",
+      "attributes": [
+        "CATFRY",
+        "DATEND",
+        "DATSTA",
+        "NOBJNM",
+        "OBJNAM",
+        "PEREND",
+        "PERSTA",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Line",
+        "Area"
+      ]
+    },
+    {
+      "code": 54,
+      "name": "Fishery zone",
+      "acronym": "FSHZNE",
+      "attributes": [
+        "NATION",
+        "NOBJNM",
+        "OBJNAM",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 55,
+      "name": "Fishing facility",
+      "acronym": "FSHFAC",
+      "attributes": [
+        "CATFIF",
+        "NOBJNM",
+        "OBJNAM",
+        "PEREND",
+        "PERSTA",
+        "STATUS",
+        "VERACC",
+        "VERLEN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Line",
+        "Area"
+      ]
+    },
+    {
+      "code": 56,
+      "name": "Fishing ground",
+      "acronym": "FSHGRD",
+      "attributes": [
+        "NOBJNM",
+        "OBJNAM",
+        "PEREND",
+        "PERSTA",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 57,
+      "name": "Floating dock",
+      "acronym": "FLODOC",
+      "attributes": [
+        "COLOUR",
+        "COLPAT",
+        "CONDTN",
+        "CONRAD",
+        "CONVIS",
+        "DATEND",
+        "DATSTA",
+        "DRVAL1",
+        "HORACC",
+        "HORCLR",
+        "HORLEN",
+        "HORWID",
+        "LIFCAP",
+        "NOBJNM",
+        "OBJNAM",
+        "STATUS",
+        "VERACC",
+        "VERLEN",
+        "VERDAT"
+      ],
+      "class": "G",
+      "primitives": [
+        "Line",
+        "Area"
+      ]
+    },
+    {
+      "code": 58,
+      "name": "Fog signal",
+      "acronym": "FOGSIG",
+      "attributes": [
+        "CATFOG",
+        "DATEND",
+        "DATSTA",
+        "NOBJNM",
+        "OBJNAM",
+        "PEREND",
+        "PERSTA",
+        "SIGFRQ",
+        "SIGGEN",
+        "SIGGRP",
+        "SIGPER",
+        "SIGSEQ",
+        "STATUS",
+        "VALMXR"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point"
+      ]
+    },
+    {
+      "code": 59,
+      "name": "Fortified structure",
+      "acronym": "FORSTC",
+      "attributes": [
+        "CATFOR",
+        "CONDTN",
+        "CONRAD",
+        "CONVIS",
+        "HEIGHT",
+        "NATCON",
+        "NOBJNM",
+        "OBJNAM",
+        "VERACC",
+        "VERDAT",
+        "VERLEN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Line",
+        "Area"
+      ]
+    },
+    {
+      "code": 60,
+      "name": "Free port area",
+      "acronym": "FRPARE",
+      "attributes": [
+        "NOBJNM",
+        "OBJNAM",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 61,
+      "name": "Gate",
+      "acronym": "GATCON",
+      "attributes": [
+        "CATGAT",
+        "CONDTN",
+        "DRVAL1",
+        "HORACC",
+        "HORCLR",
+        "NATCON",
+        "NOBJNM",
+        "OBJNAM",
+        "QUASOU",
+        "SOUACC",
+        "STATUS",
+        "VERACC",
+        "VERCLR",
+        "VERDAT"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Line",
+        "Area"
+      ]
+    },
+    {
+      "code": 62,
+      "name": "Gridiron",
+      "acronym": "GRIDRN",
+      "attributes": [
+        "HORACC",
+        "HORLEN",
+        "HORWID",
+        "NATCON",
+        "NOBJNM",
+        "OBJNAM",
+        "STATUS",
+        "VERACC",
+        "VERLEN",
+        "WATLEV"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Area"
+      ]
+    },
+    {
+      "code": 63,
+      "name": "Harbour area (administrative)",
+      "acronym": "HRBARE",
+      "attributes": [
+        "NOBJNM",
+        "OBJNAM",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 64,
+      "name": "Harbour facility",
+      "acronym": "HRBFAC",
+      "attributes": [
+        "CATHAF",
+        "CONDTN",
+        "DATEND",
+        "DATSTA",
+        "NATCON",
+        "NOBJNM",
+        "OBJNAM",
+        "PEREND",
+        "PERSTA",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Area"
+      ]
+    },
+    {
+      "code": 65,
+      "name": "Hulk",
+      "acronym": "HULKES",
+      "attributes": [
+        "CATHLK",
+        "COLOUR",
+        "COLPAT",
+        "CONRAD",
+        "CONVIS",
+        "HORACC",
+        "HORLEN",
+        "HORWID",
+        "NOBJNM",
+        "OBJNAM",
+        "VERACC",
+        "VERLEN",
+        "CONDTN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Area"
+      ]
+    },
+    {
+      "code": 66,
+      "name": "Ice area",
+      "acronym": "ICEARE",
+      "attributes": [
+        "CATICE",
+        "CONVIS",
+        "ELEVAT",
+        "HEIGHT",
+        "NOBJNM",
+        "OBJNAM",
+        "PEREND",
+        "PERSTA",
+        "STATUS",
+        "VERACC",
+        "VERDAT",
+        "VERLEN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 67,
+      "name": "Incineration area",
+      "acronym": "ICNARE",
+      "attributes": [
+        "NOBJNM",
+        "OBJNAM",
+        "PEREND",
+        "PERSTA",
+        "RESTRN",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Area"
+      ]
+    },
+    {
+      "code": 68,
+      "name": "Inshore traffic zone",
+      "acronym": "ISTZNE",
+      "attributes": [
+        "CATTSS",
+        "DATEND",
+        "DATSTA",
+        "RESTRN",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 69,
+      "name": "Lake",
+      "acronym": "LAKARE",
+      "attributes": [
+        "ELEVAT",
+        "NOBJNM",
+        "OBJNAM",
+        "VERACC",
+        "VERDAT"
+      ],
+      "class": "G",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 70,
+      "name": "Lake shore",
+      "acronym": "LAKSHR",
+      "attributes": [
+        "NOBJNM",
+        "OBJNAM"
+      ],
+      "class": "G",
+      "primitives": [
+        "Line",
+        "Area"
+      ]
+    },
+    {
+      "code": 71,
+      "name": "Land area",
+      "acronym": "LNDARE",
+      "attributes": [
+        "CONDTN",
+        "NOBJNM",
+        "OBJNAM",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Line",
+        "Area"
+      ]
+    },
+    {
+      "code": 72,
+      "name": "Land elevation",
+      "acronym": "LNDELV",
+      "attributes": [
+        "CONVIS",
+        "ELEVAT",
+        "NOBJNM",
+        "OBJNAM",
+        "VERACC",
+        "VERDAT"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Line"
+      ]
+    },
+    {
+      "code": 73,
+      "name": "Land region",
+      "acronym": "LNDRGN",
+      "attributes": [
+        "CATLND",
+        "NATQUA",
+        "NATSUR",
+        "NOBJNM",
+        "OBJNAM",
+        "WATLEV"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Area"
+      ]
+    },
+    {
+      "code": 74,
+      "name": "Landmark",
+      "acronym": "LNDMRK",
+      "attributes": [
+        "CATLMK",
+        "COLOUR",
+        "COLPAT",
+        "CONDTN",
+        "CONRAD",
+        "CONVIS",
+        "ELEVAT",
+        "FUNCTN",
+        "HEIGHT",
+        "NATCON",
+        "NOBJNM",
+        "OBJNAM",
+        "STATUS",
+        "VERACC",
+        "VERDAT",
+        "VERLEN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Line",
+        "Area"
+      ]
+    },
+    {
+      "code": 75,
+      "name": "Light",
+      "acronym": "LIGHTS",
+      "attributes": [
+        "CATLIT",
+        "COLOUR",
+        "DATEND",
+        "DATSTA",
+        "EXCLIT",
+        "HEIGHT",
+        "LITCHR",
+        "LITVIS",
+        "MARSYS",
+        "MLTYLT",
+        "NOBJNM",
+        "OBJNAM",
+        "ORIENT",
+        "PEREND",
+        "PERSTA",
+        "SECTR1",
+        "SECTR2",
+        "SIGGRP",
+        "SIGPER",
+        "SIGSEQ",
+        "STATUS",
+        "VERACC",
+        "VALNMR",
+        "VERDAT"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point"
+      ]
+    },
+    {
+      "code": 1075,
+      "name": "Light, extinguished",
+      "acronym": "_extgn",
+      "attributes": [],
+      "class": "",
+      "primitives": []
+    },
+    {
+      "code": 76,
+      "name": "Light float",
+      "acronym": "LITFLT",
+      "attributes": [
+        "COLOUR",
+        "COLPAT",
+        "CONRAD",
+        "CONVIS",
+        "DATEND",
+        "DATSTA",
+        "HORACC",
+        "HORLEN",
+        "HORWID",
+        "MARSYS",
+        "NATCON",
+        "NOBJNM",
+        "OBJNAM",
+        "PEREND",
+        "PERSTA",
+        "STATUS",
+        "VERACC",
+        "VERLEN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point"
+      ]
+    },
+    {
+      "code": 77,
+      "name": "Light vessel",
+      "acronym": "LITVES",
+      "attributes": [
+        "COLOUR",
+        "COLPAT",
+        "CONRAD",
+        "CONVIS",
+        "DATEND",
+        "DATSTA",
+        "HORACC",
+        "HORLEN",
+        "HORWID",
+        "NATCON",
+        "NOBJNM",
+        "OBJNAM",
+        "PEREND",
+        "PERSTA",
+        "STATUS",
+        "VERACC",
+        "VERLEN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point"
+      ]
+    },
+    {
+      "code": 78,
+      "name": "Local magnetic anomaly",
+      "acronym": "LOCMAG",
+      "attributes": [
+        "NOBJNM",
+        "OBJNAM",
+        "VALLMA"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Line",
+        "Area"
+      ]
+    },
+    {
+      "code": 79,
+      "name": "Lock basin",
+      "acronym": "LOKBSN",
+      "attributes": [
+        "DATEND",
+        "DATSTA",
+        "HORACC",
+        "HORCLR",
+        "HORLEN",
+        "HORWID",
+        "NOBJNM",
+        "OBJNAM",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 80,
+      "name": "Log pond",
+      "acronym": "LOGPON",
+      "attributes": [
+        "NOBJNM",
+        "OBJNAM",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Area"
+      ]
+    },
+    {
+      "code": 81,
+      "name": "Magnetic variation",
+      "acronym": "MAGVAR",
+      "attributes": [
+        "DATEND",
+        "DATSTA",
+        "RYRMGV",
+        "VALACM",
+        "VALMAG"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Line",
+        "Area"
+      ]
+    },
+    {
+      "code": 82,
+      "name": "Marine farm/culture",
+      "acronym": "MARCUL",
+      "attributes": [
+        "CATMFA",
+        "DATEND",
+        "DATSTA",
+        "EXPSOU",
+        "NOBJNM",
+        "OBJNAM",
+        "PEREND",
+        "PERSTA",
+        "QUASOU",
+        "RESTRN",
+        "SOUACC",
+        "STATUS",
+        "VALSOU",
+        "VERACC",
+        "VERDAT",
+        "VERLEN",
+        "WATLEV"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Line",
+        "Area"
+      ]
+    },
+    {
+      "code": 83,
+      "name": "Military practice area",
+      "acronym": "MIPARE",
+      "attributes": [
+        "CATMPA",
+        "DATEND",
+        "DATSTA",
+        "NOBJNM",
+        "OBJNAM",
+        "PEREND",
+        "PERSTA",
+        "RESTRN",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Area"
+      ]
+    },
+    {
+      "code": 1083,
+      "name": "Monument",
+      "acronym": "MONUMT",
+      "attributes": [],
+      "class": "",
+      "primitives": []
+    },
+    {
+      "code": 84,
+      "name": "Mooring/warping facility",
+      "acronym": "MORFAC",
+      "attributes": [
+        "BOYSHP",
+        "CATMOR",
+        "COLOUR",
+        "COLPAT",
+        "CONDTN",
+        "CONRAD",
+        "CONVIS",
+        "DATEND",
+        "DATSTA",
+        "HEIGHT",
+        "NATCON",
+        "NOBJNM",
+        "OBJNAM",
+        "PEREND",
+        "PERSTA",
+        "STATUS",
+        "VERACC",
+        "VERDAT",
+        "VERLEN",
+        "WATLEV"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Line",
+        "Area"
+      ]
+    },
+    {
+      "code": 85,
+      "name": "Navigation line",
+      "acronym": "NAVLNE",
+      "attributes": [
+        "CATNAV",
+        "DATEND",
+        "DATSTA",
+        "ORIENT",
+        "PEREND",
+        "PERSTA",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Line"
+      ]
+    },
+    {
+      "code": 86,
+      "name": "Obstruction",
+      "acronym": "OBSTRN",
+      "attributes": [
+        "CATOBS",
+        "CONDTN",
+        "EXPSOU",
+        "HEIGHT",
+        "NATCON",
+        "NATQUA",
+        "NOBJNM",
+        "OBJNAM",
+        "PRODCT",
+        "QUASOU",
+        "SOUACC",
+        "STATUS",
+        "TECSOU",
+        "VALSOU",
+        "VERACC",
+        "VERDAT",
+        "VERLEN",
+        "WATLEV",
+        "NATSUR"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Line",
+        "Area"
+      ]
+    },
+    {
+      "code": 87,
+      "name": "Offshore platform",
+      "acronym": "OFSPLF",
+      "attributes": [
+        "CATOFP",
+        "COLOUR",
+        "COLPAT",
+        "CONDTN",
+        "CONRAD",
+        "CONVIS",
+        "DATEND",
+        "DATSTA",
+        "HEIGHT",
+        "NATCON",
+        "NOBJNM",
+        "OBJNAM",
+        "PRODCT",
+        "STATUS",
+        "VERACC",
+        "VERDAT",
+        "VERLEN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Area"
+      ]
+    },
+    {
+      "code": 88,
+      "name": "Offshore production area",
+      "acronym": "OSPARE",
+      "attributes": [
+        "CATPRA",
+        "CONDTN",
+        "CONRAD",
+        "CONVIS",
+        "DATEND",
+        "DATSTA",
+        "HEIGHT",
+        "NOBJNM",
+        "OBJNAM",
+        "PRODCT",
+        "RESTRN",
+        "STATUS",
+        "VERACC",
+        "VERLEN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 89,
+      "name": "Oil barrier",
+      "acronym": "OILBAR",
+      "attributes": [
+        "CATOLB",
+        "CONDTN",
+        "DATEND",
+        "DATSTA",
+        "NOBJNM",
+        "OBJNAM",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Line"
+      ]
+    },
+    {
+      "code": 90,
+      "name": "Pile",
+      "acronym": "PILPNT",
+      "attributes": [
+        "CATPLE",
+        "COLOUR",
+        "COLPAT",
+        "CONDTN",
+        "CONVIS",
+        "DATEND",
+        "DATSTA",
+        "HEIGHT",
+        "NOBJNM",
+        "OBJNAM",
+        "VERACC",
+        "VERDAT",
+        "VERLEN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point"
+      ]
+    },
+    {
+      "code": 91,
+      "name": "Pilot boarding place",
+      "acronym": "PILBOP",
+      "attributes": [
+        "CATPIL",
+        "COMCHA",
+        "DATEND",
+        "DATSTA",
+        "NOBJNM",
+        "NPLDST",
+        "OBJNAM",
+        "PEREND",
+        "PERSTA",
+        "PILDST",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Area"
+      ]
+    },
+    {
+      "code": 92,
+      "name": "Pipeline area",
+      "acronym": "PIPARE",
+      "attributes": [
+        "CONDTN",
+        "DATEND",
+        "DATSTA",
+        "NOBJNM",
+        "OBJNAM",
+        "PRODCT",
+        "RESTRN",
+        "STATUS",
+        "CATPIP"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Area"
+      ]
+    },
+    {
+      "code": 93,
+      "name": "Pipeline, overhead",
+      "acronym": "PIPOHD",
+      "attributes": [
+        "CATPIP",
+        "CONDTN",
+        "CONRAD",
+        "CONVIS",
+        "DATEND",
+        "DATSTA",
+        "NOBJNM",
+        "OBJNAM",
+        "PRODCT",
+        "STATUS",
+        "VERACC",
+        "VERCLR",
+        "VERDAT"
+      ],
+      "class": "G",
+      "primitives": [
+        "Line"
+      ]
+    },
+    {
+      "code": 94,
+      "name": "Pipeline, submarine/on land",
+      "acronym": "PIPSOL",
+      "attributes": [
+        "BURDEP",
+        "CATPIP",
+        "CONDTN",
+        "DATEND",
+        "DATSTA",
+        "DRVAL1",
+        "DRVAL2",
+        "NOBJNM",
+        "OBJNAM",
+        "PRODCT",
+        "STATUS",
+        "VERACC",
+        "VERLEN",
+        "VERDAT"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Line"
+      ]
+    },
+    {
+      "code": 95,
+      "name": "Pontoon",
+      "acronym": "PONTON",
+      "attributes": [
+        "CONDTN",
+        "CONRAD",
+        "CONVIS",
+        "DATEND",
+        "DATSTA",
+        "NATCON",
+        "NOBJNM",
+        "OBJNAM",
+        "PEREND",
+        "PERSTA",
+        "STATUS",
+        "VERACC",
+        "VERLEN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Line",
+        "Area"
+      ]
+    },
+    {
+      "code": 96,
+      "name": "Precautionary area",
+      "acronym": "PRCARE",
+      "attributes": [
+        "DATEND",
+        "DATSTA",
+        "RESTRN",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Area"
+      ]
+    },
+    {
+      "code": 97,
+      "name": "Production / storage area",
+      "acronym": "PRDARE",
+      "attributes": [
+        "CATPRA",
+        "CONDTN",
+        "CONRAD",
+        "CONVIS",
+        "DATEND",
+        "DATSTA",
+        "ELEVAT",
+        "HEIGHT",
+        "NOBJNM",
+        "OBJNAM",
+        "PRODCT",
+        "STATUS",
+        "VERACC",
+        "VERDAT",
+        "VERLEN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Area"
+      ]
+    },
+    {
+      "code": 98,
+      "name": "Pylon/bridge support",
+      "acronym": "PYLONS",
+      "attributes": [
+        "CATPYL",
+        "COLOUR",
+        "COLPAT",
+        "CONDTN",
+        "CONRAD",
+        "CONVIS",
+        "DATEND",
+        "DATSTA",
+        "HEIGHT",
+        "NATCON",
+        "NOBJNM",
+        "OBJNAM",
+        "VERACC",
+        "VERDAT",
+        "VERLEN",
+        "WATLEV"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Area"
+      ]
+    },
+    {
+      "code": 99,
+      "name": "Radar line",
+      "acronym": "RADLNE",
+      "attributes": [
+        "NOBJNM",
+        "OBJNAM",
+        "ORIENT",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Line"
+      ]
+    },
+    {
+      "code": 100,
+      "name": "Radar range",
+      "acronym": "RADRNG",
+      "attributes": [
+        "COMCHA",
+        "DATEND",
+        "DATSTA",
+        "NOBJNM",
+        "OBJNAM",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 101,
+      "name": "Radar reflector",
+      "acronym": "RADRFL",
+      "attributes": [
+        "HEIGHT",
+        "STATUS",
+        "VERACC",
+        "VERDAT"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point"
+      ]
+    },
+    {
+      "code": 102,
+      "name": "Radar station",
+      "acronym": "RADSTA",
+      "attributes": [
+        "CATRAS",
+        "COMCHA",
+        "DATEND",
+        "DATSTA",
+        "HEIGHT",
+        "NOBJNM",
+        "OBJNAM",
+        "STATUS",
+        "VERACC",
+        "VALMXR",
+        "VERDAT"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point"
+      ]
+    },
+    {
+      "code": 103,
+      "name": "Radar transponder beacon",
+      "acronym": "RTPBCN",
+      "attributes": [
+        "CATRTB",
+        "DATEND",
+        "DATSTA",
+        "NOBJNM",
+        "OBJNAM",
+        "RADWAL",
+        "SECTR1",
+        "SECTR2",
+        "SIGGRP",
+        "SIGSEQ",
+        "STATUS",
+        "VALMXR"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point"
+      ]
+    },
+    {
+      "code": 104,
+      "name": "Radio calling-in point",
+      "acronym": "RDOCAL",
+      "attributes": [
+        "COMCHA",
+        "DATEND",
+        "DATSTA",
+        "NOBJNM",
+        "OBJNAM",
+        "ORIENT",
+        "PEREND",
+        "PERSTA",
+        "STATUS",
+        "TRAFIC"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Line"
+      ]
+    },
+    {
+      "code": 105,
+      "name": "Radio station",
+      "acronym": "RDOSTA",
+      "attributes": [
+        "CALSGN",
+        "CATROS",
+        "COMCHA",
+        "DATEND",
+        "DATSTA",
+        "ESTRNG",
+        "NOBJNM",
+        "OBJNAM",
+        "ORIENT",
+        "PEREND",
+        "PERSTA",
+        "SIGFRQ",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point"
+      ]
+    },
+    {
+      "code": 106,
+      "name": "Railway",
+      "acronym": "RAILWY",
+      "attributes": [
+        "CONDTN",
+        "HEIGHT",
+        "NOBJNM",
+        "OBJNAM",
+        "STATUS",
+        "VERACC"
+      ],
+      "class": "G",
+      "primitives": [
+        "Line"
+      ]
+    },
+    {
+      "code": 107,
+      "name": "Rapids",
+      "acronym": "RAPIDS",
+      "attributes": [
+        "NOBJNM",
+        "OBJNAM",
+        "VERACC",
+        "VERLEN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Line",
+        "Area"
+      ]
+    },
+    {
+      "code": 108,
+      "name": "Recommended route centerline",
+      "acronym": "RCRTCL",
+      "attributes": [
+        "CATTRK",
+        "DATEND",
+        "DATSTA",
+        "DRVAL1",
+        "DRVAL2",
+        "NOBJNM",
+        "OBJNAM",
+        "ORIENT",
+        "PEREND",
+        "PERSTA",
+        "QUASOU",
+        "SOUACC",
+        "STATUS",
+        "TECSOU",
+        "TRAFIC",
+        "VERDAT"
+      ],
+      "class": "G",
+      "primitives": [
+        "Line"
+      ]
+    },
+    {
+      "code": 109,
+      "name": "Recommended track",
+      "acronym": "RECTRC",
+      "attributes": [
+        "CATTRK",
+        "DATEND",
+        "DATSTA",
+        "DRVAL1",
+        "DRVAL2",
+        "NOBJNM",
+        "OBJNAM",
+        "ORIENT",
+        "PEREND",
+        "PERSTA",
+        "QUASOU",
+        "SOUACC",
+        "STATUS",
+        "TECSOU",
+        "TRAFIC",
+        "VERDAT"
+      ],
+      "class": "G",
+      "primitives": [
+        "Line",
+        "Area"
+      ]
+    },
+    {
+      "code": 110,
+      "name": "Recommended Traffic Lane Part",
+      "acronym": "RCTLPT",
+      "attributes": [
+        "DATEND",
+        "DATSTA",
+        "ORIENT",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Area"
+      ]
+    },
+    {
+      "code": 111,
+      "name": "Rescue station",
+      "acronym": "RSCSTA",
+      "attributes": [
+        "CATRSC",
+        "DATEND",
+        "DATSTA",
+        "NOBJNM",
+        "OBJNAM",
+        "PEREND",
+        "PERSTA",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point"
+      ]
+    },
+    {
+      "code": 112,
+      "name": "Restricted area",
+      "acronym": "RESARE",
+      "attributes": [
+        "CATREA",
+        "DATEND",
+        "DATSTA",
+        "NOBJNM",
+        "OBJNAM",
+        "PEREND",
+        "PERSTA",
+        "RESTRN",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 113,
+      "name": "Retro-reflector",
+      "acronym": "RETRFL",
+      "attributes": [
+        "COLOUR",
+        "COLPAT",
+        "HEIGHT",
+        "MARSYS",
+        "STATUS",
+        "VERACC",
+        "VERDAT"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point"
+      ]
+    },
+    {
+      "code": 114,
+      "name": "River",
+      "acronym": "RIVERS",
+      "attributes": [
+        "NOBJNM",
+        "OBJNAM",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Line",
+        "Area"
+      ]
+    },
+    {
+      "code": 115,
+      "name": "River bank",
+      "acronym": "RIVBNK",
+      "attributes": [
+        "NOBJNM",
+        "OBJNAM"
+      ],
+      "class": "G",
+      "primitives": [
+        "Line",
+        "Area"
+      ]
+    },
+    {
+      "code": 116,
+      "name": "Road",
+      "acronym": "ROADWY",
+      "attributes": [
+        "CATROD",
+        "CONDTN",
+        "NATCON",
+        "NOBJNM",
+        "OBJNAM",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Line",
+        "Area"
+      ]
+    },
+    {
+      "code": 117,
+      "name": "Runway",
+      "acronym": "RUNWAY",
+      "attributes": [
+        "CATRUN",
+        "CONDTN",
+        "CONVIS",
+        "NATCON",
+        "NOBJNM",
+        "OBJNAM",
+        "PEREND",
+        "PERSTA",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Line",
+        "Area"
+      ]
+    },
+    {
+      "code": 118,
+      "name": "Sand waves",
+      "acronym": "SNDWAV",
+      "attributes": [
+        "VERACC",
+        "VERLEN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Line",
+        "Area"
+      ]
+    },
+    {
+      "code": 119,
+      "name": "Sea area / named water area",
+      "acronym": "SEAARE",
+      "attributes": [
+        "CATSEA",
+        "NOBJNM",
+        "OBJNAM"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Area"
+      ]
+    },
+    {
+      "code": 120,
+      "name": "Sea-plane landing area",
+      "acronym": "SPLARE",
+      "attributes": [
+        "NOBJNM",
+        "OBJNAM",
+        "PEREND",
+        "PERSTA",
+        "RESTRN",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Area"
+      ]
+    },
+    {
+      "code": 121,
+      "name": "Seabed area",
+      "acronym": "SBDARE",
+      "attributes": [
+        "COLOUR",
+        "NATQUA",
+        "NATSUR",
+        "WATLEV",
+        "OBJNAM",
+        "NOBJNM"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Line",
+        "Area"
+      ]
+    },
+    {
+      "code": 122,
+      "name": "Shoreline Construction",
+      "acronym": "SLCONS",
+      "attributes": [
+        "CATSLC",
+        "COLOUR",
+        "COLPAT",
+        "CONDTN",
+        "CONRAD",
+        "CONVIS",
+        "DATEND",
+        "DATSTA",
+        "HEIGHT",
+        "HORACC",
+        "HORCLR",
+        "HORLEN",
+        "HORWID",
+        "NATCON",
+        "NOBJNM",
+        "OBJNAM",
+        "STATUS",
+        "VERACC",
+        "VERDAT",
+        "VERLEN",
+        "WATLEV"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Line",
+        "Area"
+      ]
+    },
+    {
+      "code": 123,
+      "name": "Signal station, traffic",
+      "acronym": "SISTAT",
+      "attributes": [
+        "CATSIT",
+        "COMCHA",
+        "DATEND",
+        "DATSTA",
+        "NOBJNM",
+        "OBJNAM",
+        "PEREND",
+        "PERSTA",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point"
+      ]
+    },
+    {
+      "code": 124,
+      "name": "Signal station, warning",
+      "acronym": "SISTAW",
+      "attributes": [
+        "CATSIW",
+        "COMCHA",
+        "DATEND",
+        "DATSTA",
+        "NOBJNM",
+        "OBJNAM",
+        "PEREND",
+        "PERSTA",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point"
+      ]
+    },
+    {
+      "code": 125,
+      "name": "Silo / tank",
+      "acronym": "SILTNK",
+      "attributes": [
+        "BUISHP",
+        "CATSIL",
+        "COLOUR",
+        "COLPAT",
+        "CONDTN",
+        "CONRAD",
+        "CONVIS",
+        "ELEVAT",
+        "HEIGHT",
+        "NATCON",
+        "NOBJNM",
+        "OBJNAM",
+        "PRODCT",
+        "STATUS",
+        "VERACC",
+        "VERDAT",
+        "VERLEN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Area"
+      ]
+    },
+    {
+      "code": 126,
+      "name": "Slope topline",
+      "acronym": "SLOTOP",
+      "attributes": [
+        "CATSLO",
+        "COLOUR",
+        "CONRAD",
+        "CONVIS",
+        "ELEVAT",
+        "NATCON",
+        "NATQUA",
+        "NATSUR",
+        "NOBJNM",
+        "OBJNAM",
+        "VERACC",
+        "VERDAT"
+      ],
+      "class": "G",
+      "primitives": [
+        "Line"
+      ]
+    },
+    {
+      "code": 127,
+      "name": "Sloping ground",
+      "acronym": "SLOGRD",
+      "attributes": [
+        "CATSLO",
+        "COLOUR",
+        "CONRAD",
+        "CONVIS",
+        "NATCON",
+        "NATQUA",
+        "NATSUR",
+        "NOBJNM",
+        "OBJNAM"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Area"
+      ]
+    },
+    {
+      "code": 128,
+      "name": "Small craft facility",
+      "acronym": "SMCFAC",
+      "attributes": [
+        "CATSCF",
+        "NOBJNM",
+        "OBJNAM",
+        "PEREND",
+        "PERSTA",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Area"
+      ]
+    },
+    {
+      "code": 129,
+      "name": "Sounding",
+      "acronym": "SOUNDG",
+      "attributes": [
+        "EXPSOU",
+        "NOBJNM",
+        "OBJNAM",
+        "QUASOU",
+        "SOUACC",
+        "TECSOU",
+        "VERDAT",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point"
+      ]
+    },
+    {
+      "code": 130,
+      "name": "Spring",
+      "acronym": "SPRING",
+      "attributes": [
+        "NOBJNM",
+        "OBJNAM"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point"
+      ]
+    },
+    {
+      "code": 131,
+      "name": "Square",
+      "acronym": "SQUARE",
+      "attributes": [
+        "CONDTN",
+        "NATCON",
+        "NOBJNM",
+        "OBJNAM",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Line",
+        "Area"
+      ]
+    },
+    {
+      "code": 132,
+      "name": "Straight territorial sea baseline",
+      "acronym": "STSLNE",
+      "attributes": [
+        "NATION"
+      ],
+      "class": "G",
+      "primitives": [
+        "Line"
+      ]
+    },
+    {
+      "code": 133,
+      "name": "Submarine transit lane",
+      "acronym": "SUBTLN",
+      "attributes": [
+        "NOBJNM",
+        "OBJNAM",
+        "RESTRN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 134,
+      "name": "Swept Area",
+      "acronym": "SWPARE",
+      "attributes": [
+        "DRVAL1",
+        "QUASOU",
+        "SOUACC",
+        "TECSOU",
+        "VERDAT"
+      ],
+      "class": "G",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 135,
+      "name": "Territorial sea area",
+      "acronym": "TESARE",
+      "attributes": [
+        "NATION",
+        "RESTRN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 135,
+      "name": "Text",
+      "acronym": "_texto",
+      "attributes": [],
+      "class": "",
+      "primitives": []
+    },
+    {
+      "code": 136,
+      "name": "Tidal stream - harmonic prediction",
+      "acronym": "TS_PRH",
+      "attributes": [
+        "NOBJNM",
+        "OBJNAM",
+        "T_MTOD",
+        "T_VAHC",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Area"
+      ]
+    },
+    {
+      "code": 137,
+      "name": "Tidal stream - non-harmonic prediction",
+      "acronym": "TS_PNH",
+      "attributes": [
+        "NOBJNM",
+        "OBJNAM",
+        "T_MTOD",
+        "T_THDF",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Area"
+      ]
+    },
+    {
+      "code": 138,
+      "name": "Tidal stream panel data",
+      "acronym": "TS_PAD",
+      "attributes": [
+        "NOBJNM",
+        "OBJNAM",
+        "TS_TSP"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Area"
+      ]
+    },
+    {
+      "code": 139,
+      "name": "Tidal stream - time series",
+      "acronym": "TS_TIS",
+      "attributes": [
+        "NOBJNM",
+        "OBJNAM",
+        "STATUS",
+        "TIMEND",
+        "TIMSTA",
+        "T_TINT",
+        "TS_TSV"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Area"
+      ]
+    },
+    {
+      "code": 140,
+      "name": "Tide - harmonic prediction",
+      "acronym": "T_HMON",
+      "attributes": [
+        "NOBJNM",
+        "OBJNAM",
+        "T_ACWL",
+        "T_MTOD",
+        "T_VAHC",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Area"
+      ]
+    },
+    {
+      "code": 141,
+      "name": "Tide - non-harmonic prediction",
+      "acronym": "T_NHMN",
+      "attributes": [
+        "NOBJNM",
+        "OBJNAM",
+        "T_ACWL",
+        "T_MTOD",
+        "T_THDF",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Area"
+      ]
+    },
+    {
+      "code": 142,
+      "name": "Tidal stream - time series",
+      "acronym": "T_TIMS",
+      "attributes": [
+        "NOBJNM",
+        "OBJNAM",
+        "T_HWLW",
+        "T_TINT",
+        "T_TSVL",
+        "TIMEND",
+        "TIMSTA",
+        "STATUS",
+        "T_ACWL"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Area"
+      ]
+    },
+    {
+      "code": 143,
+      "name": "Tideway",
+      "acronym": "TIDEWY",
+      "attributes": [
+        "NOBJNM",
+        "OBJNAM"
+      ],
+      "class": "G",
+      "primitives": [
+        "Line",
+        "Area"
+      ]
+    },
+    {
+      "code": 144,
+      "name": "Topmark",
+      "acronym": "TOPMAR",
+      "attributes": [
+        "COLOUR",
+        "COLPAT",
+        "HEIGHT",
+        "MARSYS",
+        "STATUS",
+        "TOPSHP",
+        "VERACC",
+        "VERDAT",
+        "VERLEN",
+        "DATSTA",
+        "DATEND",
+        "PEREND",
+        "PERSTA"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point"
+      ]
+    },
+    {
+      "code": 1144,
+      "name": "Tower",
+      "acronym": "TOWERS",
+      "attributes": [],
+      "class": "",
+      "primitives": []
+    },
+    {
+      "code": 145,
+      "name": "Traffic Separation Line",
+      "acronym": "TSELNE",
+      "attributes": [
+        "CATTSS",
+        "DATEND",
+        "DATSTA",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Line"
+      ]
+    },
+    {
+      "code": 146,
+      "name": "Traffic Separation Scheme  Boundary",
+      "acronym": "TSSBND",
+      "attributes": [
+        "CATTSS",
+        "DATEND",
+        "DATSTA",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Line"
+      ]
+    },
+    {
+      "code": 147,
+      "name": "Traffic Separation Scheme Crossing",
+      "acronym": "TSSCRS",
+      "attributes": [
+        "CATTSS",
+        "DATEND",
+        "DATSTA",
+        "RESTRN",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 148,
+      "name": "Traffic Separation Scheme  Lane part",
+      "acronym": "TSSLPT",
+      "attributes": [
+        "CATTSS",
+        "DATEND",
+        "DATSTA",
+        "ORIENT",
+        "RESTRN",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 149,
+      "name": "Traffic Separation Scheme  Roundabout",
+      "acronym": "TSSRON",
+      "attributes": [
+        "CATTSS",
+        "DATEND",
+        "DATSTA",
+        "RESTRN",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 150,
+      "name": "Traffic Separation Zone",
+      "acronym": "TSEZNE",
+      "attributes": [
+        "CATTSS",
+        "DATEND",
+        "DATSTA",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 151,
+      "name": "Tunnel",
+      "acronym": "TUNNEL",
+      "attributes": [
+        "BURDEP",
+        "CONDTN",
+        "HORACC",
+        "HORCLR",
+        "NOBJNM",
+        "OBJNAM",
+        "STATUS",
+        "VERACC",
+        "VERCLR"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Line",
+        "Area"
+      ]
+    },
+    {
+      "code": 152,
+      "name": "Two-way route  part",
+      "acronym": "TWRTPT",
+      "attributes": [
+        "CATTRK",
+        "DATEND",
+        "DATSTA",
+        "DRVAL1",
+        "DRVAL2",
+        "ORIENT",
+        "QUASOU",
+        "SOUACC",
+        "STATUS",
+        "TECSOU",
+        "TRAFIC",
+        "VERDAT"
+      ],
+      "class": "G",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 153,
+      "name": "Underwater rock / awash rock",
+      "acronym": "UWTROC",
+      "attributes": [
+        "EXPSOU",
+        "NATSUR",
+        "NATQUA",
+        "NOBJNM",
+        "OBJNAM",
+        "QUASOU",
+        "SOUACC",
+        "STATUS",
+        "TECSOU",
+        "VALSOU",
+        "VERDAT",
+        "WATLEV"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point"
+      ]
+    },
+    {
+      "code": 154,
+      "name": "Unsurveyed area",
+      "acronym": "UNSARE",
+      "attributes": [],
+      "class": "G",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 155,
+      "name": "Vegetation",
+      "acronym": "VEGATN",
+      "attributes": [
+        "CATVEG",
+        "CONVIS",
+        "ELEVAT",
+        "HEIGHT",
+        "NOBJNM",
+        "OBJNAM",
+        "VERACC",
+        "VERDAT",
+        "VERLEN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Line",
+        "Area"
+      ]
+    },
+    {
+      "code": 156,
+      "name": "Water turbulence",
+      "acronym": "WATTUR",
+      "attributes": [
+        "CATWAT",
+        "NOBJNM",
+        "OBJNAM"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Line",
+        "Area"
+      ]
+    },
+    {
+      "code": 157,
+      "name": "Waterfall",
+      "acronym": "WATFAL",
+      "attributes": [
+        "CONVIS",
+        "NOBJNM",
+        "OBJNAM",
+        "VERACC",
+        "VERLEN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Line"
+      ]
+    },
+    {
+      "code": 158,
+      "name": "Weed/Kelp",
+      "acronym": "WEDKLP",
+      "attributes": [
+        "CATWED",
+        "NOBJNM",
+        "OBJNAM"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Area"
+      ]
+    },
+    {
+      "code": 159,
+      "name": "Wreck",
+      "acronym": "WRECKS",
+      "attributes": [
+        "CATWRK",
+        "CONRAD",
+        "CONVIS",
+        "EXPSOU",
+        "HEIGHT",
+        "NOBJNM",
+        "OBJNAM",
+        "QUASOU",
+        "SOUACC",
+        "STATUS",
+        "TECSOU",
+        "VALSOU",
+        "VERACC",
+        "VERDAT",
+        "VERLEN",
+        "WATLEV"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Area"
+      ]
+    },
+    {
+      "code": 1159,
+      "name": "Zero meter contour",
+      "acronym": "ZEMCNT",
+      "attributes": [],
+      "class": "",
+      "primitives": []
+    },
+    {
+      "code": 160,
+      "name": "Tidal stream - flood/ebb",
+      "acronym": "TS_FEB",
+      "attributes": [
+        "CAT_TS",
+        "CURVEL",
+        "DATEND",
+        "DATSTA",
+        "NOBJNM",
+        "OBJNAM",
+        "ORIENT",
+        "PEREND",
+        "PERSTA"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Area"
+      ]
+    },
+    {
+      "code": 163,
+      "name": "New Object",
+      "acronym": "NEWOBJ",
+      "attributes": [
+        "CLSDEF",
+        "CLSNAM",
+        "COLOUR",
+        "COLPAT",
+        "CONDTN",
+        "CONRAD",
+        "CONVIS",
+        "DATEND",
+        "DATSTA",
+        "NATION",
+        "NOBJNM",
+        "OBJNAM",
+        "PEREND",
+        "PERSTA",
+        "RESTRN",
+        "STATUS",
+        "WATLEV"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Line",
+        "Area"
+      ]
+    },
+    {
+      "code": 300,
+      "name": "Accuracy of data",
+      "acronym": "M_ACCY",
+      "attributes": [
+        "HORACC",
+        "POSACC",
+        "SOUACC",
+        "VERACC"
+      ],
+      "class": "M",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 301,
+      "name": "Compilation scale of data",
+      "acronym": "M_CSCL",
+      "attributes": [
+        "CSCALE"
+      ],
+      "class": "M",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 302,
+      "name": "Coverage",
+      "acronym": "M_COVR",
+      "attributes": [
+        "CATCOV"
+      ],
+      "class": "M",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 303,
+      "name": "Horizontal datum of data",
+      "acronym": "M_HDAT",
+      "attributes": [
+        "HORDAT"
+      ],
+      "class": "M",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 304,
+      "name": "Horizontal datum shift parameters",
+      "acronym": "M_HOPA",
+      "attributes": [
+        "HORDAT",
+        "SHIPAM"
+      ],
+      "class": "M",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 305,
+      "name": "Nautical publication information",
+      "acronym": "M_NPUB",
+      "attributes": [],
+      "class": "M",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 306,
+      "name": "Navigational system of marks",
+      "acronym": "M_NSYS",
+      "attributes": [
+        "MARSYS",
+        "ORIENT"
+      ],
+      "class": "M",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 307,
+      "name": "Production information",
+      "acronym": "M_PROD",
+      "attributes": [
+        "AGENCY",
+        "CPDATE",
+        "NATION",
+        "NMDATE",
+        "PRCTRY"
+      ],
+      "class": "M",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 308,
+      "name": "Quality of data",
+      "acronym": "M_QUAL",
+      "attributes": [
+        "CATQUA",
+        "CATZOC",
+        "DRVAL1",
+        "DRVAL2",
+        "POSACC",
+        "SOUACC",
+        "SUREND",
+        "SURSTA",
+        "TECSOU",
+        "VERDAT"
+      ],
+      "class": "M",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 309,
+      "name": "Sounding datum",
+      "acronym": "M_SDAT",
+      "attributes": [
+        "VERDAT"
+      ],
+      "class": "M",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 310,
+      "name": "Survey reliability",
+      "acronym": "M_SREL",
+      "attributes": [
+        "QUAPOS",
+        "QUASOU",
+        "SCVAL1",
+        "SCVAL2",
+        "SDISMN",
+        "SDISMX",
+        "SURATH",
+        "SUREND",
+        "SURSTA",
+        "SURTYP",
+        "TECSOU"
+      ],
+      "class": "M",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 311,
+      "name": "Units of measurement of data",
+      "acronym": "M_UNIT",
+      "attributes": [
+        "DUNITS",
+        "HUNITS",
+        "PUNITS"
+      ],
+      "class": "M",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 312,
+      "name": "Vertical datum of data",
+      "acronym": "M_VDAT",
+      "attributes": [
+        "VERDAT"
+      ],
+      "class": "M",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 400,
+      "name": "Aggregation",
+      "acronym": "C_AGGR",
+      "attributes": [
+        "NOBJNM",
+        "OBJNAM"
+      ],
+      "class": "C",
+      "primitives": []
+    },
+    {
+      "code": 401,
+      "name": "Association",
+      "acronym": "C_ASSO",
+      "attributes": [
+        "NOBJNM",
+        "OBJNAM"
+      ],
+      "class": "C",
+      "primitives": []
+    },
+    {
+      "code": 402,
+      "name": "Stacked on/stacked under",
+      "acronym": "C_STAC",
+      "attributes": [],
+      "class": "C",
+      "primitives": []
+    },
+    {
+      "code": 500,
+      "name": "Cartographic area",
+      "acronym": "$AREAS",
+      "attributes": [
+        "COLOUR",
+        "ORIENT",
+        "$SCODE",
+        "$TINTS"
+      ],
+      "class": "$",
+      "primitives": []
+    },
+    {
+      "code": 501,
+      "name": "Cartographic line",
+      "acronym": "$LINES",
+      "attributes": [
+        "$SCODE"
+      ],
+      "class": "$",
+      "primitives": []
+    },
+    {
+      "code": 502,
+      "name": "Cartographic symbol",
+      "acronym": "$CSYMB",
+      "attributes": [
+        "ORIENT",
+        "$SCALE",
+        "$SCODE"
+      ],
+      "class": "$",
+      "primitives": []
+    },
+    {
+      "code": 503,
+      "name": "Compass",
+      "acronym": "$COMPS",
+      "attributes": [
+        "$CSIZE",
+        "RYRMGV",
+        "VALACM",
+        "VALMAG"
+      ],
+      "class": "$",
+      "primitives": []
+    },
+    {
+      "code": 504,
+      "name": "Text",
+      "acronym": "$TEXTS",
+      "attributes": [
+        "$CHARS",
+        "COLOUR",
+        "$JUSTH",
+        "$JUSTV",
+        "$NTXST",
+        "$SPACE",
+        "$TXSTR"
+      ],
+      "class": "$",
+      "primitives": []
+    },
+    {
+      "code": 17000,
+      "name": "Anchor berth",
+      "acronym": "achbrt",
+      "attributes": [
+        "SCAMIN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Area"
+      ]
+    },
+    {
+      "code": 17001,
+      "name": "Anchorage area",
+      "acronym": "achare",
+      "attributes": [
+        "SCAMIN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Area"
+      ]
+    },
+    {
+      "code": 17002,
+      "name": "Canal bank",
+      "acronym": "canbnk",
+      "attributes": [
+        "catbnk",
+        "CONRAD",
+        "DATEND",
+        "DATSTA",
+        "NATSUR",
+        "NOBJNM",
+        "OBJNAM"
+      ],
+      "class": "G",
+      "primitives": [
+        "Line"
+      ]
+    },
+    {
+      "code": 17003,
+      "name": "Depth area",
+      "acronym": "depare",
+      "attributes": [
+        "DRVAL1",
+        "DRVAL2",
+        "wtwdis"
+      ],
+      "class": "G",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 17004,
+      "name": "distance mark",
+      "acronym": "dismar",
+      "attributes": [
+        "CATDIS",
+        "hunits",
+        "wtwdis",
+        "SCAMIN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point"
+      ]
+    },
+    {
+      "code": 17005,
+      "name": "Restricted area",
+      "acronym": "resare",
+      "attributes": [
+        "restrn",
+        "SCAMIN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 17006,
+      "name": "River bank",
+      "acronym": "rivbnk",
+      "attributes": [
+        "catbnk",
+        "CONRAD",
+        "NATSUR",
+        "NOBJNM",
+        "OBJNAM"
+      ],
+      "class": "G",
+      "primitives": [
+        "Line"
+      ]
+    },
+    {
+      "code": 17007,
+      "name": "Signal station, traffic",
+      "acronym": "sistat",
+      "attributes": [
+        "catsit",
+        "SCAMIN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point"
+      ]
+    },
+    {
+      "code": 17008,
+      "name": "Signal station, warning",
+      "acronym": "sistaw",
+      "attributes": [
+        "catsiw",
+        "SCAMIN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point"
+      ]
+    },
+    {
+      "code": 17009,
+      "name": "Top Mark",
+      "acronym": "topmar",
+      "attributes": [
+        "COLOUR",
+        "COLPAT",
+        "HEIGHT",
+        "marsys",
+        "STATUS",
+        "TOPSHP",
+        "VERACC",
+        "verdat",
+        "VERLEN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point"
+      ]
+    },
+    {
+      "code": 17010,
+      "name": "Berth",
+      "acronym": "berths",
+      "attributes": [
+        "SCAMIN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Line",
+        "Area"
+      ]
+    },
+    {
+      "code": 17011,
+      "name": "Bridge",
+      "acronym": "bridge",
+      "attributes": [
+        "CATBRG",
+        "wtwdis",
+        "SCAMIN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 17012,
+      "name": "Cable, overhead",
+      "acronym": "cblohd",
+      "attributes": [
+        "catcbl",
+        "VERCLR",
+        "SCAMIN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Line"
+      ]
+    },
+    {
+      "code": 17013,
+      "name": "Ferry route",
+      "acronym": "feryrt",
+      "attributes": [
+        "catfry",
+        "SCAMIN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Line"
+      ]
+    },
+    {
+      "code": 17014,
+      "name": "Harbour area (administrative)",
+      "acronym": "hrbare",
+      "attributes": [
+        "SCAMIN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 17015,
+      "name": "Harbour facility",
+      "acronym": "hrbfac",
+      "attributes": [
+        "cathaf",
+        "SCAMIN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Area"
+      ]
+    },
+    {
+      "code": 17016,
+      "name": "Lock basin",
+      "acronym": "lokbsn",
+      "attributes": [
+        "horcll",
+        "horclw",
+        "SCAMIN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 17017,
+      "name": "Radio calling-in point",
+      "acronym": "rdocal",
+      "attributes": [
+        "COMCHA",
+        "ORIENT",
+        "TRAFIC",
+        "SCAMIN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Line"
+      ]
+    },
+    {
+      "code": 17018,
+      "name": "Navigational system of marks",
+      "acronym": "m_nsys",
+      "attributes": [
+        "marsys"
+      ],
+      "class": "M",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 17019,
+      "name": "Current, non-gravitational",
+      "acronym": "curent",
+      "attributes": [
+        "SCAMIN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Area"
+      ]
+    },
+    {
+      "code": 17020,
+      "name": "Hulk",
+      "acronym": "hulkes",
+      "attributes": [
+        "SCAMIN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 17021,
+      "name": "Pontoon",
+      "acronym": "ponton",
+      "attributes": [
+        "SCAMIN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 17022,
+      "name": "Sounding datum",
+      "acronym": "m_sdat",
+      "attributes": [
+        "verdat"
+      ],
+      "class": "M",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 17023,
+      "name": "Vertical datum",
+      "acronym": "m_vdat",
+      "attributes": [
+        "verdat"
+      ],
+      "class": "M",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 17024,
+      "name": "Pipeline, overhead",
+      "acronym": "pipohd",
+      "attributes": [
+        "CATPIP",
+        "PRODCT",
+        "VERCLR",
+        "SCAMIN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Line"
+      ]
+    },
+    {
+      "code": 17025,
+      "name": "Floating dock",
+      "acronym": "flodoc",
+      "attributes": [
+        "SCAMIN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 17027,
+      "name": "Checkpoint",
+      "acronym": "chkpnt",
+      "attributes": [
+        "catchp",
+        "NATION",
+        "SCAMIN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Area"
+      ]
+    },
+    {
+      "code": 17028,
+      "name": "Beacon, lateral",
+      "acronym": "bcnlat",
+      "attributes": [
+        "BCNSHP",
+        "catlam",
+        "COLOUR",
+        "SCAMIN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point"
+      ]
+    },
+    {
+      "code": 17029,
+      "name": "Buoy, lateral",
+      "acronym": "boylat",
+      "attributes": [
+        "BOYSHP",
+        "catlam",
+        "COLOUR",
+        "SCAMIN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point"
+      ]
+    },
+    {
+      "code": 17030,
+      "name": "Crane",
+      "acronym": "cranes",
+      "attributes": [
+        "CATCRN",
+        "SCAMIN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Area"
+      ]
+    },
+    {
+      "code": 17031,
+      "name": "Gate",
+      "acronym": "gatcon",
+      "attributes": [
+        "CATGAT",
+        "HORCLR",
+        "SCAMIN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Line",
+        "Area"
+      ]
+    },
+    {
+      "code": 17032,
+      "name": "Shoreline Construction",
+      "acronym": "slcons",
+      "attributes": [
+        "catslc",
+        "SCAMIN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Line",
+        "Area"
+      ]
+    },
+    {
+      "code": 17033,
+      "name": "Underwater rock / awash rock",
+      "acronym": "uwtroc",
+      "attributes": [
+        "VALSOU",
+        "watlev",
+        "SCAMIN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point"
+      ]
+    },
+    {
+      "code": 17034,
+      "name": "Conveyor",
+      "acronym": "convyr",
+      "attributes": [
+        "CATCON",
+        "SCAMIN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Line"
+      ]
+    },
+    {
+      "code": 17050,
+      "name": "Notice mark",
+      "acronym": "notmrk",
+      "attributes": [
+        "catnmk",
+        "fnctnm",
+        "SCAMIN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point"
+      ]
+    },
+    {
+      "code": 17051,
+      "name": "waterway axis",
+      "acronym": "wtwaxs",
+      "attributes": [
+        "OBJNAM",
+        "SCAMIN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Line"
+      ]
+    },
+    {
+      "code": 17052,
+      "name": "waterway profile",
+      "acronym": "wtwprf",
+      "attributes": [
+        "wtwdis",
+        "SCAMIN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Line"
+      ]
+    },
+    {
+      "code": 17053,
+      "name": "Bridge area",
+      "acronym": "brgare",
+      "attributes": [
+        "comctn",
+        "NOBJNM",
+        "OBJNAM"
+      ],
+      "class": "G",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 17054,
+      "name": "Bunker station",
+      "acronym": "bunsta",
+      "attributes": [
+        "bunves",
+        "SCAMIN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Area"
+      ]
+    },
+    {
+      "code": 17055,
+      "name": "Communication area",
+      "acronym": "comare",
+      "attributes": [
+        "COMCHA",
+        "SCAMIN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 17056,
+      "name": "Harbour basin",
+      "acronym": "hrbbsn",
+      "attributes": [
+        "SCAMIN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 17057,
+      "name": "Lock area",
+      "acronym": "lokare",
+      "attributes": [
+        "comctn",
+        "NOBJNM",
+        "OBJNAM",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 17058,
+      "name": "Lock basin part",
+      "acronym": "lkbspt",
+      "attributes": [
+        "horcll",
+        "horclw",
+        "SCAMIN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 17059,
+      "name": "port area",
+      "acronym": "prtare",
+      "attributes": [
+        "SCAMIN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 17060,
+      "name": "Beacon water-way",
+      "acronym": "bcnwtw",
+      "attributes": [
+        "BCNSHP",
+        "catwwm",
+        "COLOUR",
+        "COLPAT",
+        "CONDTN",
+        "CONRAD",
+        "CONVIS",
+        "DATEND",
+        "DATSTA",
+        "dirimp",
+        "ELEVAT",
+        "HEIGHT",
+        "marsys",
+        "NATCON",
+        "NOBJNM",
+        "OBJNAM",
+        "PEREND",
+        "PERSTA",
+        "STATUS",
+        "VERACC",
+        "verdat",
+        "VERLEN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point"
+      ]
+    },
+    {
+      "code": 17061,
+      "name": "Buoy water-way",
+      "acronym": "boywtw",
+      "attributes": [
+        "BOYSHP",
+        "catwwm",
+        "COLOUR",
+        "COLPAT",
+        "CONDTN",
+        "CONRAD",
+        "CONVIS",
+        "DATEND",
+        "DATSTA",
+        "marsys",
+        "NATCON",
+        "NOBJNM",
+        "OBJNAM",
+        "PEREND",
+        "PERSTA",
+        "STATUS",
+        "VERLEN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point"
+      ]
+    },
+    {
+      "code": 17062,
+      "name": "refuse dump",
+      "acronym": "refdmp",
+      "attributes": [
+        "SCAMIN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point"
+      ]
+    },
+    {
+      "code": 17063,
+      "name": "Route planning point",
+      "acronym": "rtplpt",
+      "attributes": [
+        "NOBJNM",
+        "OBJNAM"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point"
+      ]
+    },
+    {
+      "code": 17064,
+      "name": "terminal",
+      "acronym": "termnl",
+      "attributes": [
+        "cathaf",
+        "SCAMIN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Area"
+      ]
+    },
+    {
+      "code": 17065,
+      "name": "turning basin",
+      "acronym": "trnbsn",
+      "attributes": [
+        "SCAMIN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Area"
+      ]
+    },
+    {
+      "code": 17066,
+      "name": "Waterway area",
+      "acronym": "wtware",
+      "attributes": [
+        "catccl",
+        "dirimp",
+        "SCAMIN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 17067,
+      "name": "Waterway gauge",
+      "acronym": "wtwgag",
+      "attributes": [
+        "SCAMIN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Area"
+      ]
+    },
+    {
+      "code": 17068,
+      "name": "Time Schedule - in general",
+      "acronym": "tisdge",
+      "attributes": [
+        "cattab",
+        "schref",
+        "shptyp",
+        "useshp"
+      ],
+      "class": "O",
+      "primitives": [
+        "N"
+      ]
+    },
+    {
+      "code": 17069,
+      "name": "Vehicle transfer",
+      "acronym": "vehtrf",
+      "attributes": [
+        "catvtr",
+        "HEIGHT",
+        "SCAMIN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Area"
+      ]
+    },
+    {
+      "code": 17070,
+      "name": "Exceptional navigation structure",
+      "acronym": "excnst",
+      "attributes": [
+        "catexs",
+        "DRVAL1",
+        "verdat",
+        "wtwdis",
+        "SCAMIN"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point",
+        "Area"
+      ]
+    },
+    {
+      "code": 18001,
+      "name": "Maximum permitted ship dimensions",
+      "acronym": "lg_sdm",
+      "attributes": [],
+      "class": "G",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 18002,
+      "name": "Maximum permitted vessel speed",
+      "acronym": "lg_vsp",
+      "attributes": [],
+      "class": "G",
+      "primitives": [
+        "Area"
+      ]
+    },
+    {
+      "code": 22001,
+      "name": "Annotation",
+      "acronym": "ANNOTA",
+      "attributes": [
+        "ANATR1",
+        "ANATR2",
+        "ANATR3",
+        "ANLYR1",
+        "ANATR5",
+        "ANATR4",
+        "ANATR9",
+        "ANATRA",
+        "ANTXT1",
+        "ANATR6",
+        "ANATR7",
+        "ANATR8",
+        "DATEND",
+        "DATSTA",
+        "NOBJNM",
+        "OBJNAM",
+        "PEREND",
+        "PERSTA",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point"
+      ]
+    },
+    {
+      "code": 22009,
+      "name": "Generic Boundary",
+      "acronym": "RESTRC",
+      "attributes": [
+        "DATEND",
+        "DATSTA",
+        "NOBJNM",
+        "OBJNAM",
+        "PEREND",
+        "PERSTA",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Line"
+      ]
+    },
+    {
+      "code": 22010,
+      "name": "Traffic Line",
+      "acronym": "TRFLNE",
+      "attributes": [
+        "DATEND",
+        "DATSTA",
+        "NOBJNM",
+        "OBJNAM",
+        "PEREND",
+        "PERSTA",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Line"
+      ]
+    },
+    {
+      "code": 22011,
+      "name": "Generic NavAid",
+      "acronym": "GENNAV",
+      "attributes": [
+        "DATEND",
+        "DATSTA",
+        "NOBJNM",
+        "OBJNAM",
+        "PEREND",
+        "PERSTA",
+        "STATUS"
+      ],
+      "class": "G",
+      "primitives": [
+        "Point"
+      ]
+    }
+  ]
+}

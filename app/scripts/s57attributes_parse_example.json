@@ -1,0 +1,58 @@
+{
+  "attributes": [
+    {
+      "code": 2,
+      "name": "Beacon shape",
+      "acronym": "BCNSHP",
+      "type": "E",
+      "class": "F",
+      "values": {
+        "1": "Stake. Pole. Perch. Post",
+        "2": "Withy",
+        "3": "BeaconTower",
+        "4": "Lattice Beacon",
+        "5": "Pile Beacon",
+        "6": "Cairn",
+        "7": "Buoyant Beacon"
+      }
+    },
+    {
+      "code": 4,
+      "name": "Buoy shape",
+      "acronym": "BOYSHP",
+      "type": "E",
+      "class": "F",
+      "values": {
+        "1": "conical (nun)",
+        "2": "can (cylindrical)",
+        "3": "spherical",
+        "4": "pillar",
+        "5": "spar (spindle)",
+        "6": "barrel (tun)",
+        "7": "super-buoy",
+        "8": "ice buoy"
+      }
+    },
+    {
+      "code": 9,
+      "name": "Category of bridge",
+      "acronym": "CATBRG",
+      "type": "L",
+      "class": "F",
+      "values": {
+        "1": "fixed bridge",
+        "2": "opening bridge",
+        "3": "swing bridge",
+        "4": "lifting bridge",
+        "5": "bascule bridge",
+        "6": "pontoon bridge",
+        "7": "draw bridge",
+        "8": "transporter bridge",
+        "9": "footbridge",
+        "10": "viaduct",
+        "11": "aqueduct",
+        "12": "suspension bridge"
+      }
+    }
+  ]
+}

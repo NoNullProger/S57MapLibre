@@ -1,0 +1,80 @@
+{
+  "version": 8,
+  "name": "Minimal S-57 Debug",
+  "sources": {
+    "mbtiles": {
+      "type": "vector",
+      "url": "mbtiles://{mbtiles}"
+    }
+  },
+  "layers": [
+    {
+      "id": "bg",
+      "type": "background",
+      "paint": { "background-color": "#f0f0f0" }
+    },
+    {
+      "id": "debug-line-BCNLAT",
+      "type": "line",
+      "source": "mbtiles",
+      "source-layer": "BCNLAT",
+      "paint": { "line-color": "#d73027", "line-width": 1.2 }
+    },
+    {
+      "id": "debug-fill-BCNLAT",
+      "type": "fill",
+      "source": "mbtiles",
+      "source-layer": "BCNLAT",
+      "paint": { "fill-color": "#d73027", "fill-opacity": 0.2 }
+    },
+    {
+      "id": "debug-pt-BCNLAT",
+      "type": "circle",
+      "source": "mbtiles",
+      "source-layer": "BCNLAT",
+      "paint": { "circle-radius": 2.0, "circle-color": "#d73027" }
+    },
+    {
+      "id": "debug-line-BCNSPP",
+      "type": "line",
+      "source": "mbtiles",
+      "source-layer": "BCNSPP",
+      "paint": { "line-color": "#fc8d59", "line-width": 1.2 }
+    },
+    {
+      "id": "debug-fill-BCNSPP",
+      "type": "fill",
+      "source": "mbtiles",
+      "source-layer": "BCNSPP",
+      "paint": { "fill-color": "#fc8d59", "fill-opacity": 0.2 }
+    },
+    {
+      "id": "debug-pt-BCNSPP",
+      "type": "circle",
+      "source": "mbtiles",
+      "source-layer": "BCNSPP",
+      "paint": { "circle-radius": 2.0, "circle-color": "#fc8d59" }
+    },
+    {
+      "id": "debug-line-BERTHS",
+      "type": "line",
+      "source": "mbtiles",
+      "source-layer": "BERTHS",
+      "paint": { "line-color": "#fee090", "line-width": 1.2 }
+    },
+    {
+      "id": "debug-fill-BERTHS",
+      "type": "fill",
+      "source": "mbtiles",
+      "source-layer": "BERTHS",
+      "paint": { "fill-color": "#fee090", "fill-opacity": 0.2 }
+    },
+    {
+      "id": "debug-pt-BERTHS",
+      "type": "circle",
+      "source": "mbtiles",
+      "source-layer": "BERTHS",
+      "paint": { "circle-radius": 2.0, "circle-color": "#fee090" }
+    }
+  ]
+}
