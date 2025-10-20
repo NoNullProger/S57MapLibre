@@ -37,6 +37,10 @@ class MbtilesMapActivity : AppCompatActivity() {
     // Держим ссылку на сервер, чтобы он не был собран GC и чтобы корректно остановить в onDestroy
     private var tilesServer: MbtilesHttpServer? = null
 
+    private lateinit var s52Applier: S52PaletteApplier
+    private var paletteModes: List<String> = emptyList()
+    private var currentPaletteIndex: Int = 0
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         Mapbox.getInstance(applicationContext)
@@ -44,6 +48,11 @@ class MbtilesMapActivity : AppCompatActivity() {
 
         mapView = findViewById(R.id.mapView)
         mapView.onCreate(savedInstanceState)
+
+        // Init S-52 palette applier and available modes
+        s52Applier = S52PaletteApplier(this)
+        paletteModes = s52Applier.modes.ifEmpty { listOf("DAY_BRIGHT", "DAY_BLACKBACK", "DAY_WHITEBACK", "DUSK", "NIGHT") }
+        currentPaletteIndex = 0
 
         // 1) Готовим MBTiles (копия из assets при необходимости)
         val mbtilesFile = ensureMbtilesAvailable("26_s57.mbtiles")
@@ -63,11 +72,14 @@ class MbtilesMapActivity : AppCompatActivity() {
         // 5) Инициализация карты
         mapView.getMapAsync { map ->
             mapboxMap = map
-            map.setStyle(Style.Builder().fromJson(styleJson)) {
+            map.setStyle(Style.Builder().fromJson(styleJson)) { style ->
+                // Применяем S-52 палитру выбранного режима (по умолчанию первый из доступных)
+                val initialMode = paletteModes.getOrNull(currentPaletteIndex) ?: "DAY_BRIGHT"
+                s52Applier.apply(style, initialMode)
                 configureUiFor2D(mapboxMap)
                 adjustCameraToMbtiles(mapView, mapboxMap, mbtilesFile)
                 wireZoomControls(mapboxMap)
-                wireModeToggle(mapboxMap, styleJson) // опциональная смена фона
+                wireModeToggle(mapboxMap) // переключение режимов палитры на лету
             }
         }
     }
@@ -176,39 +188,241 @@ class MbtilesMapActivity : AppCompatActivity() {
         info: MbtilesReader.Info,
         vectorLayers: List<String>
     ): String {
+        // Отдельный fill-LNDARE должен рисоваться сразу над фоном, чтобы не перекрывать другие объекты
+        val lndareFillJson = """
+            {
+              "id": "fill-LNDARE",
+              "type": "fill",
+              "source": "mbtiles",
+              "source-layer": "LNDARE",
+              "paint": { "fill-color": "#000000", "fill-opacity": 0.0, "fill-outline-color": "rgba(0,0,0,0)" }
+            }
+        """.trimIndent()
+
         val neutralLayersJson = vectorLayers.flatMap { lyr ->
-            listOf(
-                // Линии
-                """
-                {
-                  "id": "line-$lyr",
-                  "type": "line",
-                  "source": "mbtiles",
-                  "source-layer": "$lyr",
-                  "paint": { "line-color": "#111111", "line-width": 0.8, "line-opacity": 1.0 }
+            when {
+                lyr.equals("LNDARE", ignoreCase = true) -> {
+                    // Для LNDARE: fill-слой вынесен отдельно сразу после bg; линию тоже вынесем отдельно наверх.
+                    // Здесь оставляем только точки (debug).
+                    listOf(
+                        // Точки (скрыты)
+                        """
+                        {
+                          "id": "pt-$lyr",
+                          "type": "circle",
+                          "source": "mbtiles",
+                          "source-layer": "$lyr",
+                          "paint": { "circle-radius": 2.0, "circle-color": "#111111", "circle-opacity": 0.0 }
+                        }
+                        """.trimIndent()
+                    )
                 }
-                """.trimIndent(),
-                // Полигоны — только контур (fill-opacity=0, outline=#111)
-                """
-                {
-                  "id": "fill-$lyr",
-                  "type": "fill",
-                  "source": "mbtiles",
-                  "source-layer": "$lyr",
-                  "paint": { "fill-color": "#000000", "fill-opacity": 0.0, "fill-outline-color": "#111111" }
+                lyr.equals("COALNE", ignoreCase = true) -> {
+                    // Для COALNE: линию вынесем отдельно наверх. Здесь оставляем только точки (скрыты).
+                    listOf(
+                        // Точки (скрыты)
+                        """
+                        {
+                          "id": "pt-$lyr",
+                          "type": "circle",
+                          "source": "mbtiles",
+                          "source-layer": "$lyr",
+                          "paint": { "circle-radius": 2.0, "circle-color": "#111111", "circle-opacity": 0.0 }
+                        }
+                        """.trimIndent()
+                    )
                 }
-                """.trimIndent(),
-                // Точки
-                """
-                {
-                  "id": "pt-$lyr",
-                  "type": "circle",
-                  "source": "mbtiles",
-                  "source-layer": "$lyr",
-                  "paint": { "circle-radius": 2.0, "circle-color": "#111111", "circle-opacity": 1.0 }
+                else -> {
+                    if (lyr.equals("DEPCNT", ignoreCase = true)) {
+                        // Для DEPCNT: только линии, без pt-слоя
+                        listOf(
+                            // Линия safety (VALDCO == 2.0)
+                            """
+                            {
+                              "id": "line-DEPCNT-safety",
+                              "type": "line",
+                              "source": "mbtiles",
+                              "source-layer": "DEPCNT",
+                              "filter": ["==", ["get", "VALDCO"], 2.0],
+                              "paint": { "line-color": "#111111", "line-width": 2.0, "line-opacity": 1.0 }
+                            }
+                            """.trimIndent(),
+                            // Остальные изобаты (тонкая линия)
+                            """
+                            {
+                              "id": "line-DEPCNT",
+                              "type": "line",
+                              "source": "mbtiles",
+                              "source-layer": "DEPCNT",
+                              "filter": ["!=", ["get", "VALDCO"], 2.0],
+                              "paint": { "line-color": "#111111", "line-width": 0.8, "line-opacity": 1.0 }
+                            }
+                            """.trimIndent()
+                        )
+                    } else if (lyr.equals("DEPARE", ignoreCase = true)) {
+                        // DEPARE: intertidal, shallow (≤2.0), safe (>2.0)
+                        listOf(
+                            // DEPARE-intertidal: зелёный (по палитре DEPIT). Критерий: DRVAL2 == 0.
+                            """
+                            {
+                              "id": "fill-DEPARE-intertidal",
+                              "type": "fill",
+                              "source": "mbtiles",
+                              "source-layer": "DEPARE",
+                              "filter": ["==", ["coalesce", ["get", "DRVAL2"], 0], 0],
+                              "paint": { "fill-color": "#000000", "fill-opacity": 1.0 }
+                            }
+                            """.trimIndent(),
+                            // DEPARE-shallow: мелководье (≤2.0)
+                            """
+                            {
+                              "id": "fill-DEPARE-shallow",
+                              "type": "fill",
+                              "source": "mbtiles",
+                              "source-layer": "DEPARE",
+                              "filter": ["all", [">", ["coalesce", ["get", "DRVAL2"], -9999], 0], ["<=", ["coalesce", ["get", "DRVAL2"], -9999], 2.0]],
+                              "paint": { "fill-color": "#000000", "fill-opacity": 1.0 }
+                            }
+                            """.trimIndent(),
+                            // DEPARE-medium: средние глубины (2.0 < DRVAL1 ≤ 10.0)
+                            """
+                            {
+                              "id": "fill-DEPARE-medium",
+                              "type": "fill",
+                              "source": "mbtiles",
+                              "source-layer": "DEPARE",
+                              "filter": ["all", [">", ["coalesce", ["get", "DRVAL1"], -9999], 2.0], ["<=", ["coalesce", ["get", "DRVAL1"], 9999], 10.0]],
+                              "paint": { "fill-color": "#000000", "fill-opacity": 1.0 }
+                            }
+                            """.trimIndent(),
+                            // DEPARE-safe: безопасная вода (>10.0)
+                            """
+                            {
+                              "id": "fill-DEPARE-safe",
+                              "type": "fill",
+                              "source": "mbtiles",
+                              "source-layer": "DEPARE",
+                              "filter": [">", ["coalesce", ["get", "DRVAL1"], -9999], 10.0],
+                              "paint": { "fill-color": "#000000", "fill-opacity": 1.0 }
+                            }
+                            """.trimIndent(),
+                            // Контур DEPARE (тонкий)
+                            """
+                            {
+                              "id": "outline-DEPARE",
+                              "type": "line",
+                              "source": "mbtiles",
+                              "source-layer": "DEPARE",
+                              "paint": { "line-color": "#000000", "line-width": 0.5, "line-opacity": 1.0 }
+                            }
+                            """.trimIndent()
+                        )
+                    } else if (lyr.equals("LAKARE", ignoreCase = true)) {
+                        // LAKARE: водоёмы (озёра и т.п.) — тонируем как «средняя вода» по палитре
+                        listOf(
+                            """
+                            {
+                              "id": "fill-LAKARE",
+                              "type": "fill",
+                              "source": "mbtiles",
+                              "source-layer": "LAKARE",
+                              "paint": { "fill-color": "#000000", "fill-opacity": 1.0 }
+                            }
+                            """.trimIndent(),
+                            """
+                            {
+                              "id": "outline-LAKARE",
+                              "type": "line",
+                              "source": "mbtiles",
+                              "source-layer": "LAKARE",
+                              "paint": { "line-color": "#000000", "line-width": 0.5, "line-opacity": 1.0 }
+                            }
+                            """.trimIndent()
+                        )
+                    } else if (lyr.equals("SEAARE", ignoreCase = true)) {
+                        // SEAARE: морские/водные площади — аналогично LAKARE
+                        listOf(
+                            """
+                            {
+                              "id": "fill-SEAARE",
+                              "type": "fill",
+                              "source": "mbtiles",
+                              "source-layer": "SEAARE",
+                              "paint": { "fill-color": "#000000", "fill-opacity": 1.0 }
+                            }
+                            """.trimIndent(),
+                            """
+                            {
+                              "id": "outline-SEAARE",
+                              "type": "line",
+                              "source": "mbtiles",
+                              "source-layer": "SEAARE",
+                              "paint": { "line-color": "#000000", "line-width": 0.5, "line-opacity": 1.0 }
+                            }
+                            """.trimIndent()
+                        )
+                    } else if (lyr.equals("LNDRGN", ignoreCase = true)) {
+                        // LNDRGN: область суши/ландшафт — диагностика: красный контур, без точек/заливки
+                        listOf(
+                            """
+                            {
+                              "id": "line-LNDRGN",
+                              "type": "line",
+                              "source": "mbtiles",
+                              "source-layer": "LNDRGN",
+                              "paint": { "line-color": "#FF0000", "line-width": 0.8, "line-opacity": 1.0 }
+                            }
+                            """.trimIndent()
+                        )
+                    } else if (lyr.equals("LNDELV", ignoreCase = true)) {
+                        // LNDELV: рельеф суши — только линии, без точек
+                        listOf(
+                            """
+                            {
+                              "id": "line-LNDELV",
+                              "type": "line",
+                              "source": "mbtiles",
+                              "source-layer": "LNDELV",
+                              "paint": { "line-color": "#111111", "line-width": 0.8, "line-opacity": 1.0 }
+                            }
+                            """.trimIndent()
+                        )
+                    } else {
+                        listOf(
+                            // Линии
+                            """
+                            {
+                              "id": "line-$lyr",
+                              "type": "line",
+                              "source": "mbtiles",
+                              "source-layer": "$lyr",
+                              "paint": { "line-color": "#111111", "line-width": 0.8, "line-opacity": 1.0 }
+                            }
+                            """.trimIndent(),
+                            // Полигоны — только контур (fill-opacity=0, outline=#111)
+                            """
+                            {
+                              "id": "fill-$lyr",
+                              "type": "fill",
+                              "source": "mbtiles",
+                              "source-layer": "$lyr",
+                              "paint": { "fill-color": "#000000", "fill-opacity": 0.0, "fill-outline-color": "#111111" }
+                            }
+                            """.trimIndent(),
+                            // Точки
+                            """
+                            {
+                              "id": "pt-$lyr",
+                              "type": "circle",
+                              "source": "mbtiles",
+                              "source-layer": "$lyr",
+                              "paint": { "circle-radius": 2.0, "circle-color": "#111111", "circle-opacity": 1.0 }
+                            }
+                            """.trimIndent()
+                        )
+                    }
                 }
-                """.trimIndent()
-            )
+            }
         }.joinToString(",\n")
 
         return """
@@ -231,7 +445,22 @@ class MbtilesMapActivity : AppCompatActivity() {
               "type": "background",
               "paint": { "background-color": "#ffffff" }
             },
-            $neutralLayersJson
+            $lndareFillJson,
+            $neutralLayersJson,
+            {
+              "id": "line-LNDARE",
+              "type": "line",
+              "source": "mbtiles",
+              "source-layer": "LNDARE",
+              "paint": { "line-color": "#FF0000", "line-width": 0.8, "line-opacity": 1.0 }
+            },
+            {
+              "id": "line-COALNE",
+              "type": "line",
+              "source": "mbtiles",
+              "source-layer": "COALNE",
+              "paint": { "line-color": "#111111", "line-width": 0.8, "line-opacity": 1.0 }
+            }
           ]
         }
         """.trimIndent()
@@ -326,20 +555,20 @@ class MbtilesMapActivity : AppCompatActivity() {
      * Опциональный обработчик смены фонового цвета (светлый/тёмный) кликом по тексту MODE.
      * Не влияет на данные — только на цвет background слоя.
      */
-    private fun wireModeToggle(map: MapboxMap, baseStyleJson: String) {
+    private fun wireModeToggle(map: MapboxMap) {
         val modeView = findViewById<TextView>(R.id.modeText)
-        var isDark = false
+        fun updateLabel() {
+            val name = paletteModes.getOrNull(currentPaletteIndex) ?: "MODE"
+            modeView?.text = name
+        }
+        updateLabel()
         modeView?.setOnClickListener {
-            isDark = !isDark
-            val bgColor = if (isDark) "#222222" else "#f0f0f0"
-            val styleJsonNew = baseStyleJson.replace(
-                Regex("\"background-color\":\\s*\"#[0-9a-fA-F]{6}\""),
-                "\"background-color\": \"$bgColor\""
-            )
-            map.setStyle(Style.Builder().fromJson(styleJsonNew)) {
-                // После смены стиля возвращаем 2D/север вверх
-                configureUiFor2D(map)
-                forceNorthUp2D(map)
+            if (paletteModes.isEmpty()) return@setOnClickListener
+            currentPaletteIndex = (currentPaletteIndex + 1) % paletteModes.size
+            updateLabel()
+            map.getStyle { style ->
+                val mode = paletteModes.getOrNull(currentPaletteIndex) ?: return@getStyle
+                s52Applier.apply(style, mode)
             }
         }
     }
